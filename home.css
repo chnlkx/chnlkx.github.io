@@ -262,6 +262,18 @@ summary:hover { text-decoration: underline; text-underline-offset: 0.2em; }
   line-height: 1;
 }
 .studio-art::after { top: 75%; left: 0; right: auto; font-size: 1.3rem; color: #f4a9ca; }
+.studio.arcade {
+  margin-top: clamp(1rem, 2vw, 1.5rem);
+  color: var(--ink);
+  background: #ffdf57;
+}
+.arcade h3 { font: 400 clamp(2rem, 4vw, 3.2rem)/1.1 var(--serif); letter-spacing: -0.035em; }
+.arcade h3 span { display: block; margin-top: 0.4rem; font: 700 1.15rem/1.3 var(--sans); letter-spacing: 0; }
+.arcade p { color: #463a2a; }
+.arcade .button, .arcade.studio:hover .button { color: white; background: #b3241a; }
+.arcade .button:focus-visible { outline-color: var(--ink); }
+.arcade-art { width: min(100%, 31rem); justify-self: center; }
+.arcade-art img { width: 100%; height: auto; border: 2px solid var(--ink); border-radius: 0.6rem; box-shadow: 0.4rem 0.55rem 0 #d9a800; }
 .footer { color: var(--muted); padding-block: 2rem; }
 .footer strong { color: var(--ink); }
 
@@ -318,6 +330,7 @@ summary:hover { text-decoration: underline; text-underline-offset: 0.2em; }
     background: radial-gradient(ellipse at 50% 82%, #41447c, transparent 47%), linear-gradient(#52256d, #161738);
   }
   .studio h2 { margin-bottom: 1rem; }
+  .studio.arcade { background: #ffdf57; }
   .studio-art { width: min(100%, 21rem); }
   .cv-main { width: calc(100% - 2rem); }
 }
