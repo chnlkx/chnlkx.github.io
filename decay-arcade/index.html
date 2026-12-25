@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>衰变街机 | XENONnT 衰变链</title>
+<meta name="description" content="衰变街机：用六个小游戏和十二盘资料卡带学习 XENONnT 液氙实验中的放射性衰变链。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=ZCOOL+QingKe+HuangYou&family=Noto+Sans+SC:wght@400;500;800&display=swap">
+<style>
+@font-face{font-family:Sup;font-weight:500 700;src:url(data:font/woff2;base64,d09GMgABAAAAAAsUABUAAAAAFQwAAAqnAAID1wAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbgRAcQj9IVkFSTT9NVkFSPAZgP1NUQVRoJxoAcC8kEQgKiwiINzCIYgE2AiQDSAsoAAQgBYsqByAMBxsmEgXcGLph4wAN6KcU/x8OuCED38BXM1holRMABdXIxlpVu8atra5feCc8ju3UMf7aPvAyfojfb63DjdWxYNc7YHno5aFlWjEQtTMojEzVr0xw8HHwUfGjnGAYOBYP8XZRr6r/uGeWwBGMGF0IRucIYCTHe7H8v5v/3hUygARIwuie7h9fY+oqbIWmTyhduTYjg3houjmdLFzA4pg2oyMIp0dC2ANBy8EGwLBtZw3AjLzUaQpzh/mnlg0q0BTmWfACkyLjuQMVFBcXAOB9+6V2NmF3P/gThRMCIaN0jLmbO563AdyXvRKGfoDYFoSqrItEUGVFrOpaWRba9uXPt+SthTMXEZHSHGfT/d/9wQVqQKoURejoCH19IdC1t+M1ZTtHi0OHnNbmSYecjjW53wE99awc4w45n5ZZh7jlhWVs5PaQ/0Bgy87deZhnjGiACHmLjrbQCejaTgIPZ28wEIaotP/HuptNxW+2NXR26NLQpaFLQ5dGLh0DRnDvSKxNcN0Uo4cGW22lmT7oz7obNmK0NEwpJc/RpXGliqimbG1LE/+qqpDj6rPPupwpTB2aD6a0lJwWvyjkHXk09ut8V3Gi5bGT7DWyNEpmwXAEwF4HHbSXNzw19SYR/O875fTIR0BOyI8wVVMIbRVGKlgorzrr7MsDcNXpl58diPiM0EOHstQ20lQLBcSy+IVI4oo82liVrwyvpIytJGWck8sb3mgyNSa9mzHtJBtnKmGn6XjUzh1dPO3FSQffueTOTeU/8FTMdvGdy9f8/6Cu9zhL9q++qY2uvoamnpa22nDDDDUwRBEYKoWRaOcMX6hB9r8IQYj/uwBGgNkYTzxDTgAUQJw5m6KSCd7UvhPmD0b1OlNaEwb1nLqeMgBV6sHOV3bPdFaNTMh6OX8wSN0Fc9X6f/QvaHyscDAa3+1TcJgswYeS0nFF59s5DxMMOcqIqeIxYN9+4N4xFcJIAzVr5/wTaAXaKymAKpSxrp+9IYABEXsUA7VKxSdUKCMt0HjQ4dX8vG6V0NGXrbZiRspZ29tDhBDY3JtgMnd23fdbQ+gvz+nTYGi9b9kh3GU69h9WW+UJhrO65SCdd3W364OHLFnk53sPx3W6zvZ5H+K3oazy/4j5wT0bv/H57ihQxXW3XDAMdg0jCzTKjkMs84JHVV+c33cdhTa0ue6NRirZVMf9mrlbE3TnoDGcGN03fiJoL51EENM6X1QI16Ugn0RrVEdXlDdRhWufc8qjAtfN9FdDV19nhBC4NKhz3T4ggp4B/C9C/iFsplX2DSBzfEZJ/4aedjIis1eTiV9JW0maNZLe6+0UKG6pri0vyh3+GzNmnU/WQtOU487S3vdVSJkFyplYiYXFlIQFyxnpBRgYHqccdqVOB4jVDQZM/5EQMxHGiFZpRWR6gCst0610obbH9YRFREe2XV1Dsh7z+5TxTzk7U9sZ+Ulac3K5PFcqIkz56GbdqCBAxm6g2oPnMtpGrGKmoaJlZmDM/Npfr2iVjvcpL8clH/m3c0viY6Db3OJ9rMEm2xAG4OfDWkMpKfbgDyHv8siYaGiIqDFycdJLM/k/+cvBLvKS9rPM1G1SBlV2DhUGOjV6MM/wm4aaeaDv/zK9AfU+Ut4Wj+Y+Z+STEBtS2+daZ2KkO2PvMPttpVzKUXL+6pGfU/1VegYR/gE6oUYGhmH+/roRRjrsLLqG+iy6HGzMugb6zHqAKN2SGHNMve1zEgqnVaHDuoScMqpaykLsaiocQsKa/FwWiuKkDkJaJjz4d2jEmUioIaRl9eXjkAYw3UpYgwQSz19Qy5hHiYy9TaP9yyRkSatKg73+hlNeVUdJiF1VjVNQhcWXh4OOjZZdiJQWHx8UbhqXgWxxJKbk5KYkpM2vACjHmAnkXOg+Eyow0BUsfK4zKpQHuuLNBXM2db8LFunpC+Vf6VwI5AG2SBlyGbIwWXJZwCYvRy4Hig5CAmQCQuTvcpYFIjSMjUbEsvk9TXeoM93sPm/5ODZjRewXMTEQb8RJfAWm5PCtcHNo24C/8caMWFr0+KQEuq53HTkXQkjj8HiGEetsTr3jA//fMeXjnRUGw+FE0bJchMTb889bHyEp9300va+rFGUa2rKvNm1rZB8w1rZpRNzEigd0UStbKKbzhXges1nLlmFins3/NP39ii5V4HYThGU54aZjcYeQdW5PTy7vbiF49/BPftU3QNsAIitEIkKkJg75vx/HLcTYd40IwbdcnSgRACa8UiAp3Ny2mS8dgnU7+M3FFXKeUeO4yerGamf///MXxurCFm9u3AkhZaY/gtXbqhJhjDqpL1S+G1ggXizw6WdSKSguTJcAKQ1mrUq7QkggKGI/PHQmx+MtppgGZ3+ZwfvrcGV9QmMcc2pvpZipYj0bVm2I2QyWz5SJsz772oHURw/DjsU/vEZAJi4lUUQxlELF8FeVgbLBaqRg8b53JFS6gj37hTsXxgxBtyGToy5xb+E8TtcK3uzmo43++oamytO0JY+P/5V8cd+iE6lERBmV52u8BpoaEYWIBRmpVqX75L+v57s51gUAofiPL9vXAK4uXFsgsJpZmYz4aetTMdq8lKXvYkr5xs2byxT7moCUWTT+qT0uiEifv7vQfQW3AcSfo2Gwe5KHdxaoaz9E2KdvrBZc7yDxgRVTCpJAChsfb6aMrYH/1V0/4jo+Lf0Q7WAbYrI1sEFf71SH8OmnyKDGbobgf/hZ2JsJWGOYwnk24747bjS77F0ZOXOwrgIZ7vaBNbGtEMODhvbkGWysLdZOVAgxxVhkWeBeXwhN0/lTGijtvo9GKNJMHJ6RCO9Mf1loqmmU7U43V8MMG1a6/1Z/dP+6TZWReXMMHZatv/FSS5VRiaFmq/X33+BTkdVXR88feqdzUPi1zdWP8MPNn7057Dnsg9cqGHR/Ko/RlCD4SKj0xlCiOBN3PPYfloc7NuyNa4jRJWfGtZbFcfpihpiox+a6hBxF7D/SwxbZY2toquIYM7b/FBgRw4x1naaAD1cExsR4lSgdPEcEw3DPYRr4ACurfYnF9KixYXwsxqapsTe27AwfbJsfT2LH3PgSu06Of9izOU/E2sa8D/sxPb/GgdXVXxnjDC1LCwR12YqhW/bHZepyJK4wtJyKq7TLpbhFXa799Ft1yy1s27eXNjdKl4AIEAQ4aAQrW1qwyW2EnHF0tyq1zQvwKNS/vBR//EorQzupYh5uU18mq6SNOLY5C19CH8Zkb1SOGL/hJtdOEsOfTPn3zJxZsUOuhB46JzyB0Kd/4/V6/O/iDQu8wWTSC8FOnzBbNtbngNpMKbARP4qCMqcC05WOwZeSYGytoiXwL6qmvmepTWK6vaR5ymflHKvo3TNO1wM0H6ruf0Capn4UCsBaECktwkt+VdY5ggannA2uz1ZeQbi33FS3eFSOY8vCUDimPJbiS8xLDY6XKVmUlTBUvi6/5ajMaGnJY102ngO6aO7Sokxk4YWusrw5z5ieCSTReboAa+35mfz8hQy8TlwuEFLD9cyaVH1sefjrFRs/JSsD2TyTiELquruN2BPwN/HzTlqb7mfYRGrsPWNXQXEnLvazZ3z9cES0EWZ56aYwRrr3p6F3zyai0zItqRbvlpGePzU3sKz/EBAdZ+J/5ogUAg==) format("woff2");unicode-range:U+B2-B3,U+B9,U+2070-207F,U+1D50}
+:root{color-scheme:dark;--bg:light-dark(#fff,#15140f);--ink:light-dark(#12110c,#f5f2e6);--dim:light-dark(#5b584c,#b3ae9c);--line:light-dark(#dcd8c8,#3a372c);--soft:light-dark(#f5f3ea,#211f18);
+--band:light-dark(#ffd61f,#3d3300);--a:light-dark(#ffd61f,#f2c500);--b:light-dark(#62b8ee,#58aee4);--hot:light-dark(#d42a1e,#ff7160);--st:light-dark(#12110c,#f5f2e6);--stt:light-dark(#fff,#12110c);
+--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);--s4:light-dark(#f2a600,#d28e05);--num:Sup,"Barlow Condensed","Noto Sans SC",sans-serif}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Sup,"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;overflow-x:clip}
+section{display:none;padding:20px clamp(16px,3cqw,40px) 40px;min-height:calc(100% - 60px)}section.cur{display:block}
+.yellow{background:var(--band)}.soft{background:var(--soft)}
+h1,h2,h3{margin:0;line-height:1.15;font-weight:800;text-wrap:balance}h1{font-size:clamp(32px,4.4vw,50px)}h2{font-size:clamp(26px,3.2vw,38px);margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}
+p{margin:0 0 12px;max-width:44em}.dim{color:var(--dim)}sup,sub{line-height:0;font-size:.75em}small,.sm{font-size:14px;line-height:1.6}
+a{color:inherit}
+button,select{font:inherit;font-weight:500;min-height:44px;padding:6px 16px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:4px;cursor:pointer}
+button:hover{background:var(--soft)}button.on,button.go{background:var(--ink);color:var(--bg)}button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.two{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px;align-items:start}.half{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.panel{background:var(--bg);color:var(--ink);padding:16px;border-radius:6px}
+.scroll{overflow-x:auto}svg{display:block;width:100%;height:auto;font-family:var(--num)}svg text{fill:var(--ink)}
+.big{font:700 clamp(38px,5vw,60px)/1 var(--num)}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:12px 0}dt{color:var(--dim)}dd{margin:0;font-weight:500}
+label{display:block;font-weight:500;margin-top:12px}input[type=range]{width:100%;height:44px;accent-color:var(--hot);margin:0;display:block}select{width:100%}
+.msg{min-height:3.4em;border-top:2px solid var(--ink);padding-top:10px;margin-top:12px}
+.nuc{cursor:pointer}.nuc:focus-visible{outline:none}.nuc:focus-visible rect{stroke:var(--hot);stroke-width:4}
+.key{display:inline-block;width:14px;height:14px;margin:0 5px 0 12px;vertical-align:-2px;border-radius:2px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:16px 0}.stats .big{font-size:clamp(30px,4vw,46px)}
+.bar{display:grid;grid-template-columns:8em minmax(0,1fr) 5.5em;gap:4px 14px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}.bar i{display:block;height:20px;border-radius:0 4px 4px 0;min-width:2px}.bar b{font:700 21px var(--num)}.bar p{grid-column:2/4;margin:0;font-size:15px;color:var(--dim)}
+.wrap{position:relative}.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 10px;border-radius:4px;font-size:13px;line-height:1.5;white-space:nowrap;display:none;z-index:2}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+details{margin-top:16px}summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:500}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:12px 0}
+input:not([type=range]){font:inherit;width:100%;min-height:44px;padding:6px 12px;border:2px solid var(--ink);border-radius:4px;background:var(--bg);color:var(--ink)}
+.nx{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:6px}.nx button{padding:8px 4px;line-height:1.3;border-width:3px;border-color:transparent;color:#12110c}.nx button b{display:block;font:700 22px var(--num)}.nx button span{font-size:13px}.nx .on{border-color:var(--hot);outline:2px solid var(--hot)}
+.mini{display:grid;grid-template-columns:7em minmax(0,1fr) 6em;gap:12px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}.mini i{display:block;height:16px;min-width:2px;border-radius:0 4px 4px 0}.mini b{font:700 18px var(--num)}
+body{--wall:#4aa6df;--floor:#23648f;background:linear-gradient(var(--wall) 82%,var(--floor) 82%);overflow:hidden}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) body{--wall:#174a68;--floor:#0c2c40}}:root[data-theme=dark] body{--wall:#174a68;--floor:#0c2c40}
+#cab{height:100dvh;max-width:1240px;margin:auto;display:grid;grid-template-rows:auto minmax(0,1fr) auto;background:#ffd61f;color:#12110c;border-inline:14px solid #d9a800;box-shadow:0 0 0 3px #12110c}
+#mq{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;background:#d42a1e;color:#fff;margin:10px 14px 0;padding:6px 18px;border:4px solid #12110c;border-radius:14px 14px 0 0}
+#mq h1{font:400 clamp(28px,4vw,46px)/1.1 "ZCOOL QingKe HuangYou","Noto Sans SC",sans-serif;color:#ffd61f;text-shadow:3px 3px 0 #12110c}#mq p{margin:0;font-size:15px}
+#led{margin-left:auto;background:#12110c;color:#ff7160;font:700 20px/1.2 var(--num);padding:7px 14px;border-radius:4px;min-width:9em;text-align:center}
+#snd{background:#12110c;color:#fff;border-color:#12110c;font-size:14px;padding:4px 12px}
+#scr{margin:0 14px;border:solid #12110c;border-width:12px 18px;background:var(--bg);color:var(--ink);overflow:auto;overflow-x:clip;container-type:inline-size;position:relative;overscroll-behavior:contain;border-radius:0 0 18px 18px}
+#scr.on>.cur,#scr.on>#menu.cur{animation:crt .28s ease-out}@keyframes crt{0%{clip-path:inset(48% 0)}100%{clip-path:inset(0)}}@media(prefers-reduced-motion:reduce){#scr.on>.cur{animation:none!important}}
+#bar{position:sticky;top:0;z-index:6;display:flex;justify-content:space-between;gap:8px;padding:8px clamp(16px,3cqw,40px);background:#322f24}#bar[hidden]{display:none}
+#menu{display:none;padding:20px clamp(14px,3cqw,40px) 32px}#menu.cur{display:block}#menu h2{font:400 clamp(26px,3.4cqw,36px)/1.2 "ZCOOL QingKe HuangYou","Noto Sans SC",sans-serif;color:var(--a);margin-bottom:12px}#menu .m2{margin:30px 0 2px;color:var(--b)}
+#gm1{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}#gm2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.cart{display:block;padding:0;text-align:left;border:3px solid var(--ink);border-radius:10px 10px 4px 4px;background:var(--soft);overflow:hidden;line-height:1.4}.cart:hover{background:#322f24}
+.cart svg{height:auto;aspect-ratio:200/92;border-bottom:3px solid var(--ink)}.cart b{display:block;font:400 25px/1.2 "ZCOOL QingKe HuangYou","Noto Sans SC",sans-serif;padding:10px 12px 0}.cart span{display:block;padding:2px 12px;font-size:14px;color:var(--dim)}.cart em{display:block;font:700 18px var(--num);padding:2px 12px 10px;color:var(--a)}
+.disk{display:flex;align-items:center;gap:12px;padding:10px;border:2px solid var(--line);background:var(--soft);text-align:left;line-height:1.3}.disk i{flex:none;width:50px;height:50px;display:grid;place-items:center;font:700 21px var(--num);color:#12110c;border-radius:3px}.disk small{display:block;color:var(--dim);font-size:13px;font-weight:400}
+.sel{outline:4px solid var(--hot)!important;outline-offset:2px}g.sel rect{stroke:var(--hot);stroke-width:4}
+#deck{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(18px,5vw,64px) 14px}
+#joy{flex:none;width:104px;height:104px;border-radius:50%;background:#12110c;position:relative;touch-action:none;cursor:grab;box-shadow:inset 0 0 0 9px #3a372c}#joy::before{content:"";position:absolute;inset:0;background:conic-gradient(from 45deg,#0000 0) ;}
+#joy i{position:absolute;left:25px;top:25px;width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff8a7c 0 14%,#d42a1e 15%);box-shadow:0 7px 0 #7d140c;transition:transform .08s}
+#hint{margin:0;font-size:15px;line-height:1.5;text-align:center;font-weight:500}
+#btn{display:flex;gap:16px;align-items:flex-end}#btn button{width:70px;height:70px;border-radius:50%;padding:0;border:4px solid #12110c;color:#fff;font-size:15px;box-shadow:0 7px 0 #12110c}#btn button:active{transform:translateY(6px);box-shadow:0 1px 0 #12110c}
+#kA{background:#d42a1e;margin-bottom:16px}#kB{background:#1f6fa3;margin-bottom:8px}#kC{background:#f5f2e6;color:#12110c}#btn #kC{color:#12110c}
+#ko{grid-template-columns:repeat(4,minmax(0,1fr))}#ko button{padding:12px 6px;font-size:17px;display:grid;justify-items:center;align-content:start;gap:8px}#ko svg{width:auto;height:min(20dvh,130px)}#fl{max-height:45dvh}#gopts{grid-template-columns:repeat(auto-fit,minmax(118px,1fr))}#gopts button{padding:6px 8px}#rgame{cursor:ew-resize;touch-action:none}#shift svg{max-height:30dvh}
+@container(max-width:900px){#gm2{grid-template-columns:repeat(3,minmax(0,1fr))}}@container(max-width:640px){#gm1,#gm2{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cart b{font-size:21px}.disk{padding:8px;gap:8px;font-size:15px}.disk i{width:40px;height:40px;font-size:17px}}
+@media(max-width:700px),(max-height:640px){#cab{border-inline-width:4px}#mq{margin:4px 4px 0;padding:4px 10px;flex-wrap:nowrap;gap:10px}#mq p,#hint{display:none}#mq h1{font-size:25px;white-space:nowrap}#led{font-size:16px;min-width:0;padding:5px 8px}#snd{padding:4px 8px;white-space:nowrap}#scr{margin:0 4px;border-width:6px}#deck{padding:7px 18px 10px}#joy{width:80px;height:80px}#joy i{width:42px;height:42px;left:19px;top:19px}#btn{gap:12px}#btn button{width:58px;height:58px;font-size:14px}#kA{margin-bottom:10px}#kB{margin-bottom:5px}}
+#go1{display:none;position:sticky;bottom:14px;margin:14px auto 0;z-index:4;background:#d42a1e;color:#fff;border:4px solid #ffd61f;border-radius:999px;font:400 clamp(22px,3cqw,30px)/1.2 "ZCOOL QingKe HuangYou","Noto Sans SC",sans-serif;padding:10px 30px;box-shadow:0 6px 0 #12110c}
+.att #go1{display:block;animation:blk 1.2s steps(1) infinite}@keyframes blk{0%{background:#d42a1e}60%{background:#6d1710}}
+.cart{transition:transform .18s,opacity .18s}.att .cart{opacity:.5}.att .cart.sel{opacity:1;transform:scale(1.035);outline-width:7px!important;animation:fr .8s steps(1) infinite}@keyframes fr{0%{outline-color:#ffd61f;box-shadow:0 0 0 14px #d42a1e}50%{outline-color:#fff;box-shadow:0 0 0 14px #1f6fa3}}
+@media(prefers-reduced-motion:reduce){.att #go1,.att .cart.sel{animation:none;box-shadow:0 0 0 14px #d42a1e}.cart{transition:none}}
+#fl{touch-action:manipulation;cursor:crosshair}
+@container(max-width:800px){.two,.half{grid-template-columns:minmax(0,1fr)}}
+@container(max-width:800px){#range .two>div:last-child,#chain.game .two>div:last-child{order:-1}#range .two{gap:14px}#chain.game .two{gap:12px}#chain.game #info .big{font-size:34px;float:left;margin-right:16px}#chain.game dl{grid-template-columns:repeat(4,auto);font-size:14px;margin:0 0 6px;gap:2px 8px}#chain.game #info p{clear:both;margin-bottom:0}#ko{grid-template-columns:repeat(2,minmax(0,1fr))}#ko svg{height:70px}#track .panel{padding:8px}#fl{max-height:42dvh}#track .stats .big{font-size:26px}#track .stats{margin:8px 0}}
+@container(max-width:600px){.bar{grid-template-columns:6.2em minmax(0,1fr) 4em}.bar p{grid-column:1/4}.panel{padding:12px}table{font-size:13px}}
+</style></head><body>
+<div id="cab">
+<header id="mq"><h1>衰变街机</h1><p>XENONnT 放射性链游戏机</p><div id="led" aria-live="polite"></div><button id="snd" aria-pressed="true">音效开</button></header>
+<main id="scr">
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="var(--ink)"/></marker></defs></svg>
+<div id="bar"><button id="back">← 选单</button><button id="rel"></button></div>
+<div id="menu"><h2>挑一盘游戏</h2><div id="gm1"></div><h2 class="m2">资料卡带</h2><p class="dim">卡住了就来翻资料，每盘都能动手操作。</p><div id="gm2"></div><button id="go1" tabindex="-1">按任意键开始</button></div>
+
+<section class="yellow" id="chain">
+<h2 id="ch">一条衰变链，如何闯进暗物质探测器</h2>
+<p id="cp"></p>
+<div class="two">
+<div class="panel">
+ <div class="row" id="views" style="margin-top:0"></div>
+ <div class="scroll" id="chartbox"><svg id="chart" role="group" aria-label="核素图"></svg></div>
+ <div class="sm"><span class="key" style="background:var(--a);margin-left:0"></span>α 衰变<span class="key" style="background:var(--b)"></span>β⁻ 衰变<span class="key" style="background:linear-gradient(135deg,var(--b) 50%,var(--a) 50%)"></span>两种都有<span class="key" style="background:var(--st)"></span>稳定。虚线是幻数 N=126 与 Z=82。</div>
+</div>
+<div class="panel">
+ <div hidden><button id="mBrowse" class="on">探索</button><button id="mQuiz">游戏：衰变接龙</button></div>
+ <div id="info" aria-live="polite"></div>
+</div>
+</div>
+</section>
+
+<section id="lens">
+<h2>同一条链，两种力在工作</h2>
+<p>核物理告诉你原子核往哪里走、走多快；粒子物理告诉你每一步是哪种相互作用、放出了什么粒子。</p>
+<div class="row" id="ltabs"></div>
+<div class="two half"><div class="panel soft"><svg id="ldraw" viewBox="0 0 420 250" role="img" aria-label="过程示意图"></svg></div><div id="ltext"></div></div>
+<div class="two half" style="margin-top:44px">
+ <div><h3>α 衰变的快慢由隧穿决定</h3><p>α 粒子要穿过库仑势垒。能量 Q 稍微变大，势垒就明显变薄，半衰期会缩短很多个数量级。图中 14 个点都是这两条链上的偶偶核，从 ²³²Th 的 140 亿年到 ²¹²Po 的 0.3 微秒。</p>
+ <label for="qa">α 衰变能 Q：<span id="qaV"></span> MeV</label><input type="range" id="qa" min="4" max="9" step="0.01" value="5.59">
+ <label for="za">母核质子数 Z：<span id="zaV"></span></label><input type="range" id="za" min="84" max="92" step="2" value="86">
+ <div class="dim">Viola–Seaborg 公式预测半衰期</div><div class="big" id="qaT"></div></div>
+ <div class="wrap"><svg id="gn" role="img" aria-label="盖革–努塔尔关系散点图"></svg><div class="tip"></div></div>
+</div>
+</section>
+
+<section id="tpc" class="soft">
+<h2>在液氙里，每种衰变长什么样</h2>
+<p>粒子在液氙中同时产生闪光（S1）和电离电子。电子向上漂移，进入气相后产生第二次闪光（S2）。两次闪光的时间差给出深度，S2 与 S1 之比区分电子反冲和核反冲。选一种事件，再点探测器里的任意位置。</p>
+<div class="row" id="evs"></div>
+<div class="two half">
+<svg id="tp" viewBox="0 0 360 400" style="max-width:480px;cursor:crosshair" role="img" aria-label="时间投影室剖面"></svg>
+<div><svg id="wf" viewBox="0 0 420 190" role="img" aria-label="光信号波形"></svg>
+<div id="evtext" aria-live="polite"></div>
+<p class="sm dim">波形高度为示意，没有按真实光电子数缩放。漂移时间按最大漂移 1.49 m 约 2.2 ms 估算。</p></div>
+</div>
+</section>
+
+<section id="stop">
+<h2>阻止本领：为什么 α 停在一根头发里</h2>
+<p>阻止本领 S = −dE/dx，是带电粒子每走一段路损失的能量。α 又重又慢、带两个电荷，损失极快；电子轻得多，走得远。γ 不带电，不会逐渐减速，而是走一段随机的距离后突然相互作用，所以谈平均自由程。</p>
+<div class="two half"><div>
+<div class="row" id="sps"></div><label for="se">能量：<span id="seV"></span></label><input type="range" id="se" min="-2" max="1" step="0.01" value="0.74">
+<div class="dim" id="srL"></div><div class="big" id="srV"></div><p id="srT" style="margin-top:10px"></p></div>
+<svg id="rg" role="img" aria-label="液氙中射程与能量的关系"></svg></div>
+<svg id="bragg" role="img" aria-label="沿路径的能量损失" style="margin-top:20px"></svg>
+</section>
+
+<section id="shift" class="soft">
+<h2>今晚你值班判图</h2>
+<p>十个事件，五种可能。先数 S1，再看能量和所在的带。连续答对有加分。</p>
+<div class="two"><div>
+ <div class="two half" style="gap:16px"><svg id="gw" viewBox="0 0 420 220" role="img" aria-label="待判事件波形"></svg><svg id="gb" viewBox="0 0 420 220" role="img" aria-label="待判事件在能量图上的位置"></svg></div>
+ <div class="opts" id="gopts"></div></div>
+ <div><div class="dim">得分</div><div class="big" id="gs">0</div><div id="gi" class="sm"></div><div class="msg" id="gm" aria-live="polite"></div><div class="row"><button id="gn2" class="go">下一个事件</button></div></div>
+</div>
+</section>
+
+<section id="time">
+<h2>氡走了，它的女儿还在</h2>
+<p>活度 A = λN。子核比母核短命时，几个子核半衰期之后两者活度趋于相等，这叫长期平衡。²²²Rn 到 ²¹⁴Po 几小时就能平衡，但 ²¹⁰Pb 的半衰期是 22 年，平衡在这里断开。</p>
+<div class="row" id="scs"></div>
+<div class="wrap"><svg id="bt" role="img" aria-label="活度随时间变化"></svg><div class="tip"></div></div>
+<p id="sct" style="margin-top:14px"></p>
+</section>
+
+<section id="eq" class="soft">
+<h2>长期平衡计算器</h2>
+<p>母核 1 衰变成子核 2，子核数目满足 dN₂/dt = λ₁N₁ − λ₂N₂。从纯母核开始，活度之比是 A₂/A₁ = λ₂/(λ₂−λ₁) × [1 − e<sup>−(λ₂−λ₁)t</sup>]。时间够长以后怎样，只看两个半衰期谁长。</p>
+<div class="two half"><div>
+<label for="ep">选一对母子核</label><select id="ep"></select>
+<div class="two half" style="gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))"><div><label for="e1">母核半衰期</label><input id="e1" inputmode="decimal"></div><div><label for="u1">单位</label><select id="u1"></select></div><div><label for="e2">子核半衰期</label><input id="e2" inputmode="decimal"></div><div><label for="u2">单位</label><select id="u2"></select></div></div>
+<label for="et">经过时间：<span id="etV"></span></label><input type="range" id="et" min="0" max="1" step="0.002" value="0.5">
+<div class="stats" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div><div class="big" id="eA"></div><div class="sm">此刻活度比 A₂/A₁</div></div><div><div class="big" id="eN"></div><div class="sm">此刻原子数比 N₂/N₁</div></div></div></div>
+<div><svg id="eqc" role="img" aria-label="母核与子核活度曲线"></svg><div id="eqt" aria-live="polite"></div></div></div>
+<h3 style="margin:40px 0 16px;font-size:24px">用它算四件真事</h3>
+<div class="two half" id="eqx"></div>
+<div class="two half" style="margin-top:28px"><div><h3>含量与活度换算</h3><p>材料报告有时写 ppb，有时写 mBq/kg。平衡时整条链每个成员的活度都等于链首的活度。</p>
+<label for="cu">链首核素</label><select id="cu"><option value="U">²³⁸U</option><option value="T">²³²Th</option></select><label for="cp">质量含量（ppb）</label><input id="cp" inputmode="decimal" value="1"></div>
+<div><div class="big" id="co"></div><p id="ct" style="margin-top:10px"></p></div></div>
+</section>
+
+<section id="calc">
+<h2>自己动手，把氡压到太阳中微子的水平</h2>
+<p>氙不断流过低温精馏塔，氡被留在塔里直到衰变。只要抽走氡的速度接近它自己衰变的速度，活度就减半。最后剩下多少低能本底，还取决于 ²¹⁴Pb 直接跃迁到 ²¹⁴Bi 基态的概率。</p>
+<div class="two half"><div>
+ <label for="fl2">液氙精馏流量：<span id="flV"></span> kg/h</label><input type="range" id="fl2" min="0" max="71" step="1" value="62">
+ <label for="gx">同时从气相抽取氡</label><select id="gx"><option value="1">开启（活度再除以 1.94）</option><option value="0">关闭</option></select>
+ <label for="br">²¹⁴Pb 基态分支比采用</label><select id="br"><option value="9.8">9.8%，XENONnT 直接测量</option><option value="9.2">9.2%，LNHB 评价值</option><option value="12.7">12.7%，核数据表 NDS</option></select>
+ <div class="stats"><div><div class="big" id="cR"></div><div class="sm">²²²Rn，μBq/kg</div></div><div><div class="big" id="cP"></div><div class="sm">²¹⁴Pb，μBq/kg</div></div><div><div class="big" id="cN" style="color:var(--hot)"></div><div class="sm">1–140 keV 本底，每吨·年</div></div></div>
+ <div id="cb"></div>
+ </div>
+ <div class="wrap"><svg id="bs" role="img" aria-label="铅-214 基态 β 能谱"></svg><div class="tip"></div><p class="sm" id="bst"></p></div></div>
+<details><summary>模型怎么算的</summary><p class="sm">活度 = 3.62 ÷ 1.94（若气相抽取开启）÷ (1 + (F/M)/λ)，其中 M = 8520 kg，λ = 0.181 /天。满开 62 kg/h 时得到约 0.95 μBq/kg，实测是 0.90 ± 0.07。²¹⁴Pb 活度取 ²²²Rn 的 0.66 倍，因为部分带电子核会贴到电极和壁上。基态跃迁中落进 1–140 keV 的比例取 15.8%，由 2022 年 SR0 结果反推：1.31 μBq/kg、1.16 吨·年、当时采用的分支比 12.7%，对应 960 个事件。右图的能谱只用允许跃迁加非相对论费米函数近似，得到约 19%；真实的 ²¹⁴Pb 是一级禁戒跃迁，低能部分更少，所以计算器没有用图里的比例。</p></details>
+</section>
+
+<section id="track" class="yellow">
+<h2>追踪看不见的 ²¹⁴Pb</h2>
+<p>白圈闪过处，²¹⁴Pb 诞生了。它不发光，只随箭头漂流。倒计时结束前，把圈移到它会在的地方。圈越大越容易抓到，也扔掉越多有用的氙。</p>
+<div class="two"><div class="panel"><svg id="fl" viewBox="0 0 400 420" tabindex="0" role="application" aria-label="液氙对流场，点击或用方向键移动否决圈" style="max-width:620px;margin:auto"></svg></div>
+<div class="panel"><div class="row" style="margin-top:0" id="rads"></div><button id="tgo" class="go">开始 6 轮</button>
+<div class="stats" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div><div class="big" id="tH">0/0</div><div class="sm">抓到的 ²¹⁴Pb</div></div><div><div class="big" id="tL">0%</div><div class="sm">平均损失的氙</div></div></div>
+<div class="msg" id="tm" aria-live="polite">选好圈的大小，按开始。白点闪过的地方就是 ²¹⁸Po 衰变处。</div></div></div>
+</section>
+
+<section id="iso">
+<h2>氙自己也有放射性</h2>
+<p>天然氙有九种同位素，其中 ¹²⁴Xe 和 ¹³⁶Xe 会极慢地衰变。中子和宇宙线还会造出更多不稳定的氙。点一个看它在探测器里意味着什么。</p>
+<div class="nx" id="xs"></div>
+<div class="sm" style="margin-top:10px"><span class="key" style="background:var(--st);margin-left:0"></span>天然存在<span class="key" style="background:var(--hot)"></span>电子俘获<span class="key" style="background:var(--b)"></span>β⁻<span class="key" style="background:var(--a)"></span>同质异能态，放 γ</div>
+<div class="msg" id="xt" aria-live="polite"></div>
+<div class="two half" style="margin-top:36px">
+<div><h3>互动：一个热中子撞进天然氙</h3><p>谁会抓住它？由丰度乘以热中子吸收截面决定。</p><div class="row"><button data-n="1" class="go nb">射入 1 个</button><button data-n="100" class="nb">100 个</button><button data-n="10000" class="nb">1 万个</button><button data-n="0" class="nb">清零</button></div><div id="nr"></div><p class="sm" id="nm" aria-live="polite" style="margin-top:10px"></p></div>
+<div><h3>互动：把氙从地面搬到地下</h3><p>地面上的宇宙线中子不断活化氙。搬到地下后生产基本停止，只剩衰变。</p><label for="ca">地面存放：<span id="caV"></span> 天</label><input type="range" id="ca" min="0" max="365" value="90"><label for="cd">地下冷却：<span id="cdV"></span> 天</label><input type="range" id="cd" min="0" max="365" value="60"><div id="cr"></div><p class="sm">A = A<sub>饱和</sub> × (1 − e<sup>−λt₁</sup>) × e<sup>−λt₂</sup>，t₁ 是地面天数，t₂ 是地下天数。海平面饱和活度取 LUX 的测量值，误差约 20%。单位 μBq/kg，对照：XENONnT 的 ²²²Rn 是 0.9。</p></div></div>
+</section>
+
+<section id="mat" class="soft">
+<h2>材料里的放射性，决定氡从哪里来</h2>
+<p>XENONnT 用高纯锗谱仪、质谱和氡析出测量筛选每种材料。注意 ²³⁸U 与 ²²⁶Ra 常常差很多：冶炼和化工提纯会把化学性质不同的元素分开，平衡被打断，要很多年甚至上千年才恢复。</p>
+<div class="row" id="ms"></div>
+<div class="two half"><div id="mb"></div><div id="mt"></div></div>
+<div style="margin-top:36px"><div><h3>氡的析出：总共 35.7 mBq</h3><p>所有接触氙的表面加起来，每秒约放出 0.036 个氡原子。摊到 8.4 吨氙里就是 4.2 μBq/kg，之后再靠精馏往下压。</p><div id="em"></div></div>
+</div>
+</section>
+
+<section id="cal">
+<h2>刻度源：先认识已知，才能找未知</h2>
+<p>每种源回答一个问题：能量刻度准不准、电子反冲带在哪、核反冲带在哪、阈值附近还看得见吗。点标尺上的源查看细节。</p>
+<div class="scroll"><svg id="cl" role="group" aria-label="刻度源能量标尺"></svg></div>
+<div class="msg" id="cx" aria-live="polite"></div>
+</section>
+
+<section id="budget" class="soft">
+<h2>氡链不是唯一的来源</h2>
+<p>首次科学运行（SR0，1.16 吨·年，1–140 keV）里拟合出的电子反冲事件。黄色来自铀系，蓝色是氙自身的双弱衰变，其余为黑色。</p>
+<div id="bud"></div>
+<div class="two half" style="margin-top:36px"><div><h3>²¹⁰Pb：贴在壁上的长期麻烦</h3><p>空气中的氡在制造阶段就把 ²¹⁰Pb 沉积到特氟龙表面。它 22 年才减半，等于整个实验期间都在。靠近壁的事件会损失电子，S2 变小，看起来像核反冲，因此分析时要切掉外圈。</p></div>
+<div><h3>α 也能造出中子</h3><p>铀系和钍系的 α 打到特氟龙里的 ¹⁹F 等轻核会发生 (α,n) 反应，²³⁸U 还会自发裂变。中子单次散射与 WIMP 信号几乎没有区别，所以 XENONnT 在外面加了水切伦科夫中子否决探测器。</p></div></div>
+</section>
+
+<section id="src">
+<h2>数据来源</h2>
+<ul class="sm" style="padding-left:20px">
+<li><a href="https://arxiv.org/abs/2502.04209">XENONnT 氡去除至太阳中微子水平</a>：²²²Rn 活度、精馏流量、降低倍数</li>
+<li><a href="https://arxiv.org/abs/2207.11330">XENONnT 电子反冲新物理搜索</a>：SR0 本底拟合表</li>
+<li><a href="https://arxiv.org/abs/2606.17920">²¹²Pb 与 ²¹⁴Pb 分支比直接测量</a>：能级与分支比</li>
+<li><a href="https://arxiv.org/abs/2608.29450">XENONnT 低能太阳中微子测量</a>：²¹⁴Pb/²²²Rn 比值、¹²⁴Xe 与 ¹³⁶Xe 半衰期</li>
+<li><a href="https://arxiv.org/abs/2502.18005">XENONnT 3.1 吨·年 WIMP 搜索</a>：探测器尺寸、漂移电场、表面与中子本底</li>
+<li><a href="https://arxiv.org/abs/2403.14878">XENON1T 氡本底离线标记</a>：追踪方法与效率</li>
+<li><a href="https://arxiv.org/abs/2205.04158">¹²⁴Xe 与 ¹³⁶Xe 双弱衰变</a>：各壳层俘获比例</li>
+<li><a href="https://arxiv.org/abs/1602.01138">²²⁰Rn 刻度源</a>：钍系刻度原理</li>
+<li><a href="https://arxiv.org/abs/2112.05629">XENONnT 材料放射性控制</a>：各材料活度、氡析出总量与来源</li>
+<li><a href="https://arxiv.org/abs/1507.03792">氙与铜的宇宙线活化</a>：海平面饱和活度（含引用的 LUX 数值）</li>
+<li><a href="https://arxiv.org/abs/2412.10451">XENONnT ⁸⁸YBe 中子刻度</a>与<a href="https://arxiv.org/abs/2612.10567">液氙刻度综述</a>：刻度源用途与能量</li>
+<li><a href="https://www.nist.gov/pml/stopping-power-range-tables-electrons-protons-and-helium-ions">NIST 阻止本领表</a>与<a href="https://pml.nist.gov/PhysRefData/XrayMassCoef/ElemTab/z54.html">氙的光子衰减表</a></li></ul>
+<p class="sm">链上 25 个放射性核素的半衰期取自 ENSDF，并与 ICRP-107 逐个比对；Q 值取自 AME2020 原子质量表。两套半衰期最大相差约 1%。概率小于 0.1% 的分支没有画出。γ 能量取自 ENSDF，射程取自 NIST 的 ASTAR 与 ESTAR，光子衰减取自 NIST XCOM，最新评价值可查 <a href="https://www.nndc.bnl.gov/nudat3/">NuDat</a>。</p>
+<details><summary>全部核素数据表</summary><div class="scroll"><table id="tab"></table></div></details>
+</section>
+<section id="range">
+<h2>射程竞猜</h2>
+<p>把挡板放在你认为它会停下的地方，然后发射。刻度是对数的，差十倍就是零分。</p>
+<div class="two"><div class="panel soft"><svg id="rgame" role="img" aria-label="射程竞猜靶道"></svg><label for="rx">挡板位置：<span id="rxV"></span></label><input type="range" id="rx" min="-4" max="2.5" step="0.01" value="-1"></div>
+<div><div class="big" id="rq" style="font-size:28px"></div><div class="sm" id="ri" style="margin-top:8px"></div><div class="row"><button id="rf" class="go">发射</button></div><div class="msg" id="rm" aria-live="polite"></div></div></div>
+</section>
+<section id="peak">
+<h2>锗谱认峰</h2><p>谱仪上冒出一条 γ 峰，它说明材料里有什么？链的不同段由不同的 γ 线代表。</p><svg id="hsp" viewBox="0 0 800 230" preserveAspectRatio="none" style="height:min(30dvh,230px)" role="img" aria-label="锗谱仪能谱示意"></svg><div class="sm dim">能谱示意，横轴 0 到 2800 keV</div><div class="big" id="hq" style="margin-top:8px"></div><div class="sm" id="hi"></div><div class="opts" id="ho"></div><div class="msg" id="hm" aria-live="polite"></div><button id="hn" class="go">下一条</button></section>
+<section id="pick">
+<h2>今天该用哪个源</h2>
+<div class="two"><div><p id="kq" style="font-size:19px;font-weight:500"></p><div class="opts" id="ko"></div></div><div><div class="sm" id="ki"></div><div class="msg" id="km" aria-live="polite"></div><button id="kn" class="go">下一题</button></div></div>
+</section>
+</main>
+<div id="deck"><div id="joy" aria-hidden="true"><i></i></div><p id="hint"></p><div id="btn"><button id="kC"><span>随机</span></button><button id="kB"><span>返回</span></button><button id="kA"><span>确定</span></button></div></div>
+</div>
+
+<script>
+{
+const $=i=>document.getElementById(i),R=Math.random,SU='⁰¹²³⁴⁵⁶⁷⁸⁹',sup=n=>String(n).replace(/\d/g,d=>SU[d]);
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const save=(k,v)=>{try{localStorage.setItem('xnt-'+k,v)}catch{}},load=k=>{try{return +localStorage.getItem('xnt-'+k)||0}catch{return 0}};
+const Y=3.156e7,D=86400;
+const fmtT=s=>{const f=(v,u)=>(v>=100?Math.round(v):+v.toPrecision(3))+' '+u;
+ if(s>=1e8*Y)return f(s/Y/1e8,'亿年');if(s>=1e4*Y)return f(s/Y/1e4,'万年');if(s>=Y)return f(s/Y,'年');if(s>=D)return f(s/D,'天');if(s>=3600)return f(s/3600,'小时');if(s>=60)return f(s/60,'分钟');if(s>=1)return f(s,'秒');if(s>=1e-3)return f(s*1e3,'毫秒');if(s>=1e-6)return f(s*1e6,'微秒');return f(s*1e9,'纳秒')};
+// id: [Z, 半衰期 s, 模式, Q MeV, 子核, 说明]
+const N={
+U238:[92,4.468e9*Y,'a',4.270,'Th234','钢、钛、特氟龙和光电管里都有微量铀。它还会自发裂变放出中子，是核反冲本底的来源之一。'],
+Th234:[90,24.1*D,'b',.274,'Pa234','β 能量很低，出不了材料，对液氙几乎没有直接影响。'],
+Pa234:[91,1.159*60,'b',2.268,'U234','这里指同质异能态 ²³⁴ᵐPa。它的 1001 keV γ 线常用来筛查材料里的铀。'],
+U234:[92,2.455e5*Y,'a',4.858,'Th230','几十万年的半衰期，让铀系上段的平衡很容易在材料提纯时被打破。'],
+Th230:[90,7.538e4*Y,'a',4.770,'Ra226','留在固体里，不会自己进入氙。'],
+Ra226:[88,1600*Y,'a',4.871,'Rn222','氡的直接母核。镭衰变时 α 的反冲能把 ²²²Rn 踢出材料表面，加上扩散，就是氡的析出。选材料时重点测它。'],
+Rn222:[86,3.822*D,'a',5.590,'Po218','惰性气体，几乎不发生化学反应，净化氙用的热吸气剂拦不住它，要靠低温精馏分离。3.8 天足够它混匀整个 8.5 吨液氙。它的 α 有 5.49 MeV，远高于暗物质能区，自己不是问题，反而能用来数氡。'],
+Po218:[84,3.097*60,'a',6.115,'Pb214','α 闪光标出了 ²¹⁴Pb 的出生地点，可以用来追踪后面的本底。衰变后的离子带正电，部分会漂到阴极。'],
+Pb214:[82,27.06*60,'b',1.018,'Bi214','整条链的主角。半衰期各家测量略有出入，26.8 到 27.1 分钟都能见到。约 10% 的衰变直接到 ²¹⁴Bi 基态，不带 γ，只留下一个电子。当中微子拿走大部分能量时，这个电子只有几 keV，和新物理信号落在同一能区。'],
+Bi214:[83,19.71*60,'b',3.269,'Po214','紧接着就是 ²¹⁴Po 的 α，两次信号只隔约 164 微秒，几乎都能剔除。它的 2448 keV γ 靠近 ¹³⁶Xe 的双β衰变能 2458 keV，干扰无中微子双β搜索。另有约 0.02% 走 α 分支。'],
+Po214:[84,163.6e-6,'a',7.834,'Pb210','链上能量最高、寿命最短的 α。与前一个 β 组成 BiPo 符合信号，是识别氡链的指纹。'],
+Pb210:[82,22.2*Y,'b',.0635,'Bi210','22 年的半衰期让平衡在这里断开。液氙里新生成的很少，真正的麻烦是早先沉积在特氟龙表面上的那些。'],
+Bi210:[83,5.012*D,'b',1.161,'Po210','几乎是纯 β 发射体，表面上的 β 会形成贴壁事件。'],
+Po210:[84,138.376*D,'a',5.408,'Pb206','特氟龙表面的 5.3 MeV α 能与 ¹⁹F 发生 (α,n) 反应产生中子。'],
+Pb206:[82,0,'s',0,'','铀系终点，质子数 82 是幻数，稳定。从 ²³⁸U 到这里共 8 次 α、6 次 β⁻。'],
+Th232:[90,1.40e10*Y,'a',4.082,'Ra228','比宇宙年龄还长的半衰期。钍系在材料中同样普遍。'],
+Ra228:[88,5.75*Y,'b',.0455,'Ac228','半衰期几年，会让钍系上下两段在新材料里不平衡。'],
+Ac228:[89,6.15*3600,'b',2.124,'Th228','911 keV 和 969 keV 的 γ 线用来在材料筛查中识别钍。'],
+Th228:[90,1.9125*Y,'a',5.520,'Ra224','XENON 的刻度源里装的就是它。它留在源里，只放出 ²²⁰Rn。'],
+Ra224:[88,3.66*D,'a',5.789,'Rn220','与 ²²⁸Th 一起留在刻度源中，持续供给 ²²⁰Rn。'],
+Rn220:[86,55.6,'a',6.405,'Po216','也叫钍射气。只活约一分钟，从材料里析出后多半在路上就衰变了，所以本底贡献远小于 ²²²Rn。人为注入时却是很好的刻度工具。'],
+Po216:[84,.144,'a',6.906,'Pb212','紧跟 ²²⁰Rn 的第二个 α，两者相隔约 0.15 秒，可用来测液氙的流动。'],
+Pb212:[82,10.622*3600,'b',.569,'Bi212','刻度的主力。约 14.8% 直接到基态，给出平坦的低能电子反冲。XENONnT 用它画出电子反冲带。停止注入后几天就衰变干净，不留长寿命污染。'],
+Bi212:[83,60.55*60,'ab',2.252,'Po212','链在这里分叉：64% 走 β⁻ 到 ²¹²Po，36% 走 α（Q=6.21 MeV）到 ²⁰⁸Tl。'],
+Po212:[84,.299e-6,'a',8.954,'Pb208','只活 0.3 微秒，它与前面的 β 常在同一个波形里重叠。子核是双幻核，因此 Q 值特别大。'],
+Tl208:[81,3.053*60,'b',4.998,'Pb208','放出 2615 keV 的 γ，是天然放射性里最强的高能 γ 之一，能从外部材料穿进液氙深处。'],
+Pb208:[82,0,'s',0,'','双幻核：Z=82，N=126。特别稳定，钍系在此终止。']};
+const Ael=id=>+id.match(/\d+/)[0],nm=id=>sup(Ael(id))+(id=='Pa234'?'ᵐ':'')+id.match(/[A-Z][a-z]?/)[0],Zn=id=>N[id][0],Nn=id=>Ael(id)-N[id][0];
+const U='U238 Th234 Pa234 U234 Th230 Ra226 Rn222 Po218 Pb214 Bi214 Po214 Pb210 Bi210 Po210 Pb206'.split(' '),T='Th232 Ra228 Ac228 Th228 Ra224 Rn220 Po216 Pb212 Bi212 Po212 Tl208 Pb208'.split(' ');
+const V=[['氡链 ²²²Rn',U.slice(6)],['钍射气链 ²²⁰Rn',T.slice(5)],['完整铀系',U],['完整钍系',T]];
+let vi=0,cur='Rn222',quiz=null,timer=0,log='';
+$('views').innerHTML=V.map((v,i)=>`<button data-i="${i}">${v[0]}</button>`).join('');
+const kids=id=>id=='Bi212'?['Po212','Tl208']:N[id][4]?[N[id][4]]:[];
+function chart(){if(!$('chartbox').clientWidth)return;
+ const L=V[vi][1],n0=Math.min(...L.map(Nn))-1,n1=Math.max(...L.map(Nn))+1,z0=Math.min(...L.map(Zn))-1,z1=Math.max(...L.map(Zn))+1,co=n1-n0+1,ro=z1-z0+1;
+ const W=$('chartbox').clientWidth,c=Math.max(vi>1?40:44,(W-34)/co),w=co*c+34,h=ro*c+30,s=$('chart'),X=n=>34+(n-n0)*c,Yy=z=>(z1-z)*c;
+ s.style.width=w+'px';s.setAttribute('viewBox',`0 0 ${w} ${h}`);
+ let o=`<defs><linearGradient id="ab" x2="1" y2="1"><stop offset=".5" stop-color="var(--b)"/><stop offset=".5" stop-color="var(--a)"/></linearGradient></defs>`;
+ for(let z=z0;z<=z1;z++){o+=`<text x="4" y="${Yy(z)+c/2+5}" font-size="14">${z}</text>`;for(let n=n0;n<=n1;n++)o+=`<rect x="${X(n)+1}" y="${Yy(z)+1}" width="${c-2}" height="${c-2}" fill="var(--soft)"/>`}
+ for(let n=n0;n<=n1;n++)o+=`<text x="${X(n)+c/2}" y="${ro*c+16}" font-size="14" text-anchor="middle">${n}</text>`;
+ o+=`<text x="4" y="14" font-size="14" font-weight="700">Z</text><text x="4" y="${ro*c+16}" font-size="14" font-weight="700">N</text>`;
+ if(n0<=126&&n1>=126)o+=`<rect x="${X(126)}" y="0" width="${c}" height="${ro*c}" fill="none" stroke="var(--dim)" stroke-dasharray="5 4"/>`;
+ if(z0<=82)o+=`<rect x="34" y="${Yy(82)}" width="${co*c}" height="${c}" fill="none" stroke="var(--dim)" stroke-dasharray="5 4"/>`;
+ const vis=id=>!quiz||quiz.seen.includes(id);
+ for(const id of L)if(vis(id)){const[z,t,m]=N[id],x=X(Nn(id)),y=Yy(z),on=id==cur,F=m=='s'?'var(--st)':m=='a'?'var(--a)':m=='b'?'var(--b)':'url(#ab)',tc=m=='s'?'var(--stt)':'#12110c',t2=t?fmtT(t).replace(' ',''):'稳定',fs=Math.min(13,(c-4)/(t2.length*.62));
+  o+=`<g class="nuc" data-id="${id}" tabindex="0" role="button" aria-label="${nm(id)}，${t2}"><rect x="${X(Nn(id))+1}" y="${y+1}" width="${c-2}" height="${c-2}" fill="${F}" stroke="${on?'var(--hot)':'none'}" stroke-width="4"/><text x="${x+c/2}" y="${y+c*.48}" font-size="${Math.min(24,c*(id=='Pa234'?.3:.36))}" font-weight="700" text-anchor="middle" style="fill:${tc}">${nm(id)}</text><text x="${x+c/2}" y="${y+c*.8}" font-size="${fs}" text-anchor="middle" style="fill:${tc}">${t2}</text></g>`}
+ for(const id of L)if(vis(id))for(const k of kids(id))if(L.includes(k)&&vis(k)){const dn=Nn(k)-Nn(id),dz=Zn(k)-Zn(id),al=dn==-2,q=al?.66:.42,x=X(Nn(id))+c/2,y=Yy(Zn(id))+c/2;
+  o+=`<path d="M${x-c*q} ${y+(al?1:-1)*c*q}L${x+dn*c+c*q*(al?1:.98)} ${y-dz*c-(al?1:-1)*c*q}" stroke="var(--ink)" stroke-width="2" marker-end="url(#ar)" style="${al?'':'display:none'}"/>`}
+ s.innerHTML=o;
+ [...$('views').children].forEach((b,i)=>b.classList.toggle('on',i==vi));
+ const g=s.querySelector(`[data-id=${cur}] rect`);if(g&&w>W+2){const x=+g.getAttribute('x');$('chartbox').scrollLeft=x-W/2}
+}
+const mode={a:'α 衰变',b:'β⁻ 衰变',ab:'β⁻ 64% / α 36%',s:'稳定'};
+function info(){
+ const n=N[cur];
+ if(quiz){const q=quiz,end=n[2]=='s'||q.life<1;
+  $('info').innerHTML=`<div class="big">${nm(cur)}</div><dl><dt>质子 Z</dt><dd>${n[0]}</dd><dt>中子 N</dt><dd>${Nn(cur)}</dd><dt>剩余机会</dt><dd>${q.life} 次</dd><dt>已走步数</dt><dd>${q.seen.length-1}</dd></dl>${end?`<div class="row"><button class="go" data-q="again">再玩一次</button></div>`:`<p>它下一步怎么衰变？</p><div class="row"><button class="go" data-q="a">α：Z−2，N−2</button><button class="go" data-q="b">β⁻：Z+1，N−1</button></div>`}<div class="msg">${q.msg}</div><p class="sm dim">上方可以换一条链。最高纪录：${load('chain')} 步全对。</p>`;return}
+ $('info').innerHTML=`<div class="big">${nm(cur)}</div><dl><dt>半衰期</dt><dd>${n[1]?fmtT(n[1]):'稳定'}</dd><dt>方式</dt><dd>${mode[n[2]]}</dd>${n[3]?`<dt>衰变能 Q</dt><dd>${n[3]} MeV</dd>`:''}<dt>组成</dt><dd>${n[0]} 质子，${Nn(cur)} 中子</dd></dl><p>${n[5]}</p><div class="row">${n[2]=='s'?'<button class="go" data-q="top">回到起点</button>':'<button class="go" data-q="one">衰变一次</button><button data-q="auto">'+(timer?'暂停':'自动走完')+'</button>'}</div><div class="msg sm">${log||'每次衰变的等待时间都是随机抽取的，多试几次看看指数分布有多分散。'}</div>`}
+const draw=()=>{chart();info()};
+function step(){const n=N[cur];if(n[2]=='s'){clearInterval(timer);timer=0;return draw()}
+ const t=-Math.log(1-R())*n[1]/Math.LN2,k=cur=='Bi212'?(R()<.64?'Po212':'Tl208'):n[4];
+ log=`${nm(cur)} 等了 ${fmtT(t)} 后衰变成 ${nm(k)}，是半衰期的 ${(t/n[1]).toFixed(2)} 倍。`;cur=k;if(N[k][2]=='s'){clearInterval(timer);timer=0}draw()}
+const stop=()=>{clearInterval(timer);timer=0};
+function newQuiz(){stop();cur=V[vi][1][0];quiz={life:3,seen:[cur],bad:0,msg:'提示：每次 α 都让中子相对质子更富余，过富余时就轮到 β⁻ 来修正。'}}
+$('views').onclick=e=>{const b=e.target.closest('button');if(!b)return;stop();vi=+b.dataset.i;log='';cur=V[vi][1][0];if(quiz)newQuiz();draw()};
+const pick=e=>{const g=e.target.closest('.nuc');if(g&&!quiz){stop();cur=g.dataset.id;log='';draw();return 1}};
+$('chart').onclick=pick;$('chart').onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();if(pick(e))$('chart').querySelector(`[data-id=${cur}]`).focus()}};
+$('mBrowse').onclick=()=>{quiz=null;log='';$('mBrowse').className='on';$('mQuiz').className='';draw()};
+$('mQuiz').onclick=()=>{newQuiz();$('mQuiz').className='on';$('mBrowse').className='';draw()};
+$('info').onclick=e=>{const q=e.target.dataset.q;if(!q)return;
+ if(q=='one'){stop();step()}else if(q=='top'){cur=V[vi][1][0];log='';draw()}else if(q=='auto'){if(timer)stop();else{timer=setInterval(step,1100);step()}draw()}
+ else if(q=='again'){newQuiz();draw()}
+ else{const m=N[cur][2],o=cur,ok=m.includes(q);setTimeout(()=>sfx(ok));
+  if(ok){cur=cur=='Bi212'?(q=='a'?'Tl208':'Po212'):N[cur][4];quiz.seen.push(cur);quiz.msg=`对。${nm(o)} → ${nm(cur)}${q=='a'?' + α':' + e⁻ + ν̄ₑ'}。${N[cur][2]=='s'?`到达终点，用掉 ${quiz.bad} 次机会。${N[cur][5]}`:''}`;if(N[cur][2]=='s'&&!quiz.bad&&quiz.seen.length-1>load('chain'))save('chain',quiz.seen.length-1)}
+  else{quiz.life--;quiz.bad++;quiz.msg=quiz.life?`不对。再想想 ${nm(o)} 在图上的位置：N/Z = ${(Nn(o)/Zn(o)).toFixed(3)}。`:`机会用完了。${nm(o)} 走的是${mode[m]}。`}
+  draw()}};
+
+// ---- 相互作用
+const ln=(a,b,c,d,x='',o='')=>`<path d="M${a} ${b}L${c} ${d}" stroke="var(--${o||'ink'})" stroke-width="2.5" fill="none" ${x}/>`,tx=(x,y,t,a='')=>`<text x="${x}" y="${y}" font-size="17" ${a}>${t}</text>`;
+const wav=(a,b,c,d)=>{let p='M'+a+' '+b;const n=40,L=Math.hypot(c-a,d-b);for(let i=1;i<=n;i++){const t=i/n,s=Math.sin(t*Math.PI*8)*5;p+=`L${a+(c-a)*t-(d-b)/L*s} ${b+(d-b)*t+(c-a)/L*s}`}return`<path d="${p}" fill="none" stroke="var(--hot)" stroke-width="2.5"/>`};
+const levels=[[0,'9.8%'],[295,'42.6%'],[352,'42.8%'],[534,'1.9%'],[839,'3.0%']];
+const dbl=(i,o,le,zero)=>[[45,1],[205,-1]].map(([y,s])=>ln(20,y,180,y)+ln(180,y,395,y)+tx(24,y-8,i)+tx(380,y-8,o)+wav(180,y,250,y+s*45)+(le=='e'?ln(250,y+s*45,390,y+s*30)+tx(394,y+s*30+5,'e⁻'):ln(60,y+s*45,250,y+s*45)+tx(24,y+s*45+5,'e⁻'))+(zero?'':ln(250,y+s*45,390,y+s*62,'stroke-dasharray="6 4"')+tx(394,y+s*62+5,le=='e'?'ν̄':'ν'))).join('')+(zero?ln(250,90,250,160,'stroke-dasharray="6 4"','hot')+tx(260,130,'ν = ν̄ ?'):'');
+const LS=[
+['α：隧穿',()=>{let p='M20 205';p+='L90 205 90 60';for(let x=90;x<=400;x+=6)p+=`L${x} ${205-145*90/x*1}`;let w='';for(let x=20;x<=400;x+=2){const a=x<90?26:x<200?26*Math.exp(-(x-90)/42):2.2;w+=(w?'L':'M')+x+' '+(135-a*Math.sin(x/5))}return`<path d="${p}" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M20 135H400" stroke="var(--dim)" stroke-dasharray="4 4"/><path d="${w}" fill="none" stroke="var(--hot)" stroke-width="2"/>`+tx(34,230,'核内')+tx(150,72,'库仑势垒')+tx(300,120,'逃出的 α')},'强相互作用束缚，电磁势垒阻挡','α 粒子是两个质子和两个中子，结合得特别紧，放出它能释放几 MeV。强力把它留在核内，库仑势垒挡在外面，它靠量子隧穿逃出去。','能量是单一值，在液氙里径迹极短，电离密集，大部分电子又复合成光。所以 α 的 S1 很大，S2 相对很小，一眼可辨。'],
+['β⁻：d → u',()=>ln(20,40,395,40)+tx(24,32,'u')+tx(380,32,'u')+ln(20,75,395,75)+tx(24,67,'d')+tx(380,67,'d')+ln(20,110,395,110)+tx(24,102,'d')+tx(380,102,'u')+wav(170,110,250,170)+tx(165,160,'W⁻')+ln(250,170,390,145)+tx(396,150,'e⁻')+ln(250,170,390,215,'stroke-dasharray="6 4"')+tx(396,220,'ν̄'),'弱相互作用，带电流','中子里一个 d 夸克放出虚 W⁻ 变成 u，中子变成质子。W⁻ 立刻变成电子和反电子中微子。这是三体末态，能量随机分配，所以电子能谱是连续的。','²¹⁴Pb 的衰变能有 1018 keV，但中微子可以拿走几乎全部。电子只剩几 keV 的那一小部分，就是 XENONnT 最主要的低能本底。'],
+['γ：能级',()=>{const y=e=>215-e*.2;return ln(20,11,130,11)+tx(24,32,'²¹⁴Pb')+levels.map(([e,b],i)=>ln(210,y(e),310,y(e))+tx(316,y(e)+(e==295?13:e==352?-2:5),`${e} keV`)+`<path d="M130 11L${210} ${y(e)}" stroke="var(--b)" stroke-width="${1+parseFloat(b)/9}"/>`).join('')+ln(235,y(352),235,212,'','hot')+ln(275,y(295),275,212,'','hot')+tx(210,240,'²¹⁴Bi，红线为 γ')},'电磁相互作用','β 衰变常常先到子核的激发态，再放 γ 回到基态。²¹⁴Pb 有约 43% 到 352 keV、43% 到 295 keV，约 10% 直接到基态。','到激发态的那 90% 同时放出 β 和 γ。γ 在液氙内部很快被吸收，总能量至少 295 keV，自动离开低能区。只有直接到基态的部分留下来，所以分支比从 9.2% 还是 12.7% 会直接改变本底预期。'],
+['EC：俘获',()=>ln(20,60,395,60)+tx(24,50,'u')+tx(380,50,'d')+wav(170,60,235,150)+tx(215,105,'W⁺')+ln(20,170,235,150)+tx(24,195,'e⁻（K 壳层）')+ln(235,150,390,190,'stroke-dasharray="6 4"')+tx(394,195,'ν'),'弱相互作用，带电流','原子核抓住一个内层电子，把一个质子变成中子，只放出中微子。留下的电子空穴由外层电子填补，放出 X 射线和俄歇电子。','³⁷Ar 的 K 壳层俘获总是给出 2.82 keV，像一根刻度尺，XENONnT 用它检验最低能量处的响应。'],
+['2νββ：¹³⁶Xe',()=>dbl('d','u','e'),'弱相互作用，二阶过程','单次 β 衰变在能量上被禁止，但两个中子可以同时变成质子。它需要交换两个 W，所以极慢：半衰期约 2.17 × 10²¹ 年，是宇宙年龄的一千多亿倍。','氙里天然就有约 8.9% 的 ¹³⁶Xe，搬不走也不会减少。它的连续谱在几十 keV 以上逐渐超过 ²¹⁴Pb，成为 1–140 keV 内最多的一类事件。'],
+['2νECEC：¹²⁴Xe',()=>dbl('u','d','x'),'弱相互作用，二阶过程','两个质子同时各俘获一个轨道电子。衰变能 2857 keV 几乎都被两个中微子带走，看得见的只有电子壳层重排的能量。XENON1T 在 2019 年首次直接观测到它。','双 K 俘获给出 64.3 keV 的单能峰，占 72%；KL 在约 37 keV；LL 在约 10 keV，正好落进 WIMP 搜索区。XENONnT 最新测得半衰期 (8.4 ± 0.9) × 10²¹ 年。'],
+['0νββ：未发现',()=>dbl('d','u','e',1),'超出标准模型，尚未观测到','如果中微子是自己的反粒子（马约拉纳粒子），一个顶点放出的中微子可以在另一个顶点被吸收，末态只有两个电子，轻子数改变 2。','¹³⁶Xe 的信号会是 2458 keV 处的一个尖峰。²¹⁴Bi 的 2448 keV γ 只差 10 keV，因此压低氡同样是下一代液氙实验寻找它的前提。']];
+let li=1;const lens=()=>{$('ltabs').innerHTML=LS.map((l,i)=>`<button data-i="${i}" class="${i==li?'on':''}">${l[0]}</button>`).join('');const l=LS[li];$('ldraw').innerHTML=l[1]();$('ltext').innerHTML=`<h3>${l[2]}</h3><p>${l[3]}</p><h3>在 XENONnT 里</h3><p>${l[4]}</p>`};
+$('ltabs').onclick=e=>{if(e.target.dataset.i){li=+e.target.dataset.i;lens();$('ltabs').children[li].focus()}};
+
+// ---- 图表工具
+const tip=(svg,h,x,y)=>{const t=svg.parentNode.querySelector('.tip');if(!h){t.style.display='none';return}t.innerHTML=h;t.style.display='block';t.style.left=Math.max(0,Math.min(x+12,svg.clientWidth-t.offsetWidth))+'px';t.style.top=Math.max(0,y-t.offsetHeight-8)+'px'};
+const EE=Object.keys(N).filter(k=>N[k][2]=='a'),VS=(z,q)=>10**((1.66175*z-8.5166)/Math.sqrt(q)-.20228*z-33.9069);
+function gn(){if(!$('gn').clientWidth)return;const s=$('gn'),W=s.clientWidth,H=Math.min(420,W*.85),x=q=>78+(q-3.8)/5.4*(W-94),y=t=>18+(18-Math.log10(t))/26*(H-60);s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.style.height=H+'px';
+ const q=+$('qa').value,z=+$('za').value;let o='';
+ for(const[t,l]of[[1e-6,'1 μs'],[1,'1 秒'],[D,'1 天'],[Y,'1 年'],[1e9*Y,'10 亿年']])o+=ln(78,y(t),W-10,y(t)).replace('--ink','--line').replace('2.5','1')+`<text x="72" y="${y(t)+5}" font-size="14" text-anchor="end">${l}</text>`;
+ for(let k=4;k<=9;k++)o+=`<text x="${x(k)}" y="${H-24}" font-size="14" text-anchor="middle">${k}</text>`;o+=`<text x="${W-10}" y="${H-5}" font-size="14" text-anchor="end">Q（MeV）</text>`;
+ let p='';for(let k=4;k<=9;k+=.05)p+=(p?'L':'M')+x(k)+' '+y(VS(z,k));o+=`<path d="${p}" fill="none" stroke="var(--hot)" stroke-width="2"/>`;
+ const lab={Th232:[8,-6],Rn222:[-12,18],Po214:[10,4],Po212:[-10,14],Ra226:[10,2]};
+ for(const k of EE){const X=x(N[k][3]),Yk=y(N[k][1]);o+=`<g data-t="${nm(k)}：Q ${N[k][3]} MeV，${fmtT(N[k][1])}"><circle cx="${X}" cy="${Yk}" r="14" fill="transparent"/><circle cx="${X}" cy="${Yk}" r="6" fill="var(--ink)" stroke="var(--bg)" stroke-width="2"/></g>`;if(lab[k])o+=`<text x="${X+lab[k][0]}" y="${Yk+lab[k][1]}" font-size="16" font-weight="700" text-anchor="${lab[k][0]<0?'end':'start'}">${nm(k)}</text>`}
+ o+=`<circle cx="${x(q)}" cy="${y(VS(z,q))}" r="8" fill="var(--hot)" stroke="var(--bg)" stroke-width="2"/>`;s.innerHTML=o;$('qaV').textContent=q.toFixed(2);$('zaV').textContent=z;$('qaT').textContent=fmtT(VS(z,q))}
+$('qa').oninput=$('za').oninput=gn;$('gn').onpointermove=e=>{const g=e.target.closest('g[data-t]'),r=$('gn').getBoundingClientRect();tip($('gn'),g&&g.dataset.t,e.clientX-r.left,e.clientY-r.top)};$('gn').onpointerleave=()=>tip($('gn'));
+
+// ---- TPC
+const EV=[['²²²Rn 的 α',{s1:1,s2:.35},'一个巨大的 S1','5.49 MeV 全部沉积在不到 0.1 mm 内。能量远超搜索区，直接排除，同时可以拿来精确测量氡的活度。'],
+['²¹⁴Pb 的 β',{s1:.18,s2:.6},'普通的单次电子反冲','电子打在氙原子的电子上，S2 与 S1 之比高。没有 γ 相伴，就没有别的线索，只能靠压低氡来减少它。'],
+['²¹⁴Bi–Po 符合',{s1:.45,s2:.7,bp:1},'两个 S1 紧挨着','先是 β，平均约 236 微秒后是 7.69 MeV 的 α（半衰期 164 微秒）。一次漂移还没结束，第二个信号就来了，所以几乎都能剔除。'],
+['¹²⁴Xe 双 K 俘获',{s1:.4,s2:.8},'固定在 64.3 keV','X 射线和俄歇电子一起沉积能量。单独一个事件看不出来，积累后形成尖峰。'],
+['中子或 WIMP',{s1:.16,s2:.22,nr:1},'核反冲，S2 偏小','撞上的是整个氙核。它减速快，更多能量变成热，能放出的电子少，S2 与 S1 之比低。中子常会多次散射，WIMP 只会撞一次。']];
+let ei=2,pos=[200,250],af=0;
+$('evs').innerHTML=EV.map((e,i)=>`<button data-i="${i}">${e[0]}</button>`).join('');
+const pk=(x,h,w,b)=>`<path d="M${x-w} ${b}Q${x-w*.3} ${b} ${x} ${b-h}Q${x+w*.3} ${b} ${x+w} ${b}z" fill="var(--${w>6?'b':'hot'})"/>`;
+function wave(ev,dt,prog,dly,H=190){const b=H-40,x=t=>36+t/2.8*370;let o=ln(30,b,412,b);for(const t of[0,1,2])o+=`<text x="${x(t)}" y="${b+18}" font-size="14" text-anchor="middle">${t}</text>`;o+=`<text x="412" y="${b+34}" font-size="14" text-anchor="end">毫秒</text>`;
+ const P=[[0,ev.s1,3,'S1'],[dt,ev.s2,11,'S2']];if(ev.bp)P.push([dly,1,3,'S1′'],[dt+dly,.4,11,'S2′']);
+ for(const[t,h,w,l]of P)if(t<=prog)o+=pk(x(t),h*(b-34),w,b)+`<text x="${x(t)+(l=='S1′'||l=='S2′'?5:0)}" y="${b-h*(b-34)-7}" font-size="15" font-weight="700" text-anchor="${l.length>2?'start':'middle'}">${l}</text>`;return o}
+function tpc(p){const e=EV[ei],[X,Yp]=pos,top=62,dt=(Yp-top)/300*2.2,dl=.24,pr=p*2.8;let o=`<rect x="46" y="26" width="268" height="356" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><rect x="46" y="${top}" width="268" height="300" fill="var(--b)" opacity=".35"/>`;
+ for(let y=70;y<362;y+=14)o+=`<rect x="36" y="${y}" width="8" height="6" fill="var(--s2)"/><rect x="316" y="${y}" width="8" height="6" fill="var(--s2)"/>`;
+ for(let x=54;x<306;x+=18)o+=`<rect x="${x}" y="28" width="13" height="13" rx="3" fill="var(--ink)"/><rect x="${x}" y="367" width="13" height="13" rx="3" fill="var(--ink)"/>`;
+ o+=`<path d="M46 ${top}H314" stroke="var(--ink)" stroke-dasharray="3 3"/>`+`<text x="54" y="57" font-size="14">气氙</text><text x="54" y="80" font-size="14">液氙，漂移电场 23 V/cm</text><text x="54" y="354" font-size="14">阴极</text><text x="180" y="18" font-size="14" text-anchor="middle">光电管阵列（上下各一）</text><text x="180" y="397" font-size="14" text-anchor="middle">直径 1.33 m，漂移 1.49 m，两侧是场整形铜环</text>`;
+ const at=(t0,big)=>{const f=pr-t0;if(f<0)return'';let r='';if(f<.35)r+=`<circle cx="${X}" cy="${Yp}" r="${10+f*260}" fill="none" stroke="var(--hot)" stroke-width="3" opacity="${1-f/.35}"/>`;const y=Yp-f/2.2*300;if(y>top)for(let i=-3;i<4;i++)r+=`<circle cx="${X+i*4}" cy="${y+(i%2)*4}" r="3" fill="var(--s1)"/>`;else if(f<dt+.3)r+=`<ellipse cx="${X}" cy="52" rx="${big?44:32}" ry="9" fill="var(--hot)"/>`;return r};
+ o+=at(0,e[1].s2>.5)+(e[1].bp?at(dl,0):'')+`<circle cx="${X}" cy="${Yp}" r="5" fill="var(--hot)" stroke="var(--bg)" stroke-width="2"/>`;$('tp').innerHTML=o;$('wf').innerHTML=wave(e[1],dt,pr,dl)
+}
+function fire(){cancelAnimationFrame(af);const e=EV[ei];[...$('evs').children].forEach((b,i)=>b.classList.toggle('on',i==ei));$('evtext').innerHTML=`<h3>${e[2]}</h3><p>${e[3]}</p><p class="sm">深度约 ${((pos[1]-62)/300*1.49).toFixed(2)} m，漂移时间约 ${((pos[1]-62)/300*2.2).toFixed(2)} ms。</p>`;
+ if(still)return tpc(1);const t0=performance.now(),f=t=>{const p=Math.max(0,Math.min(1,(t-t0)/3600));tpc(p);if(p<1)af=requestAnimationFrame(f)};af=requestAnimationFrame(f)}
+$('evs').onclick=e=>{if(e.target.dataset.i){ei=+e.target.dataset.i;fire()}};
+$('tp').onclick=e=>{const r=$('tp').getBoundingClientRect();pos=[Math.max(66,Math.min(294,(e.clientX-r.left)/r.width*360)),Math.max(84,Math.min(350,(e.clientY-r.top)/r.height*400))];fire()};
+
+// ---- 判图游戏
+const GO=['α 衰变','²¹⁴BiPo','¹²⁴Xe 双 K 俘获','β 电子反冲','核反冲'],GX=['MeV 级能量，S1 巨大而 S2 相对小，图上已超出量程。','两个 S1 相隔几百微秒，是 ²¹⁴Bi 的 β 接 ²¹⁴Po 的 α。','电子反冲带上，能量落在 64.3 keV 附近。真实分析里单个事件也可能是恰好这个能量的 β，要靠统计区分。','在电子反冲带上，能量没有落在特征峰。可能来自 ²¹⁴Pb、⁸⁵Kr 或 ¹³⁶Xe。','点落在下方的核反冲带。可能是中子，也可能是大家在找的东西。'];
+let g;const gE=()=>{const k=g.bag[g.n];let E=64.3+(R()-.5)*4;if(k==3){do E=4+R()*92;while(E>54&&E<75)}if(k==4)E=3+R()*18;return{k,E,dt:.5+R()*1.6,dl:.12+R()*.3,j:(R()-.5)*8,a:[5.49,6.0,7.69][R()*3|0]}};
+const shuffle=a=>{for(let i=a.length;i--;){const j=R()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const bx=E=>44+E/100*360,ey=E=>50+34*(1-Math.exp(-E/12)),ny=E=>112+26*(1-Math.exp(-E/12));
+function gshow(){const e=g.e,k=e.k,sh=[{s1:1,s2:.35},{s1:.4,s2:.7,bp:1},{s1:.42,s2:.8},{s1:.1+e.E/220,s2:.35+e.E/220},{s1:.12+e.E/250,s2:.14+e.E/300}][k];$('gw').innerHTML=wave(sh,e.dt,9,e.dl,220);
+ const bd=(f,m,c)=>{let u='',d='';for(let E=1;E<=m;E+=3){u+=(u?'L':'M')+bx(E)+' '+(f(E)-13);d=`L${bx(E)} ${f(E)+13}`+d}return`<path d="${u}${d}z" fill="${c}" opacity=".55"/>`};
+ let o=bd(ey,100,'var(--b)')+bd(ny,45,'var(--a)')+ln(44,180,410,180)+`<text x="406" y="48" font-size="15" text-anchor="end">电子反冲带</text><text x="${bx(47)}" y="142" font-size="15">核反冲带</text><text x="44" y="16" font-size="14">S2/S1（对数，示意）</text><text x="410" y="215" font-size="14" text-anchor="end">重建能量（keV）</text>`;
+ for(const t of[0,20,40,64.3,100])o+=`<text x="${bx(t)}" y="197" font-size="14" text-anchor="middle">${t}</text>`+ln(bx(t),180,bx(t),t==64.3&&k>1?60:175,t==64.3?'stroke-dasharray="3 4"':'').replace('2.5','1');
+ o+=k<2?`<text x="225" y="166" font-size="16" font-weight="700" text-anchor="middle" style="fill:var(--hot)">${k?'最大一次沉积 7.69':'能量 '+e.a} MeV，超出量程 →</text>`:`<circle cx="${bx(e.E)}" cy="${(k==4?ny:ey)(e.E)+e.j}" r="8" fill="var(--hot)" stroke="var(--bg)" stroke-width="2"/>`;$('gb').innerHTML=o;
+ $('gi').textContent=`第 ${g.n+1} / 10 个，连对 ${g.st}，最高分 ${load('shift')}`;$('gs').textContent=g.s;$('gn2').disabled=!g.done;$('gopts').innerHTML=GO.map((x,i)=>`<button data-i="${i}" ${g.done?'disabled':''}>${x}</button>`).join('')}
+function gnew(){g={n:0,s:0,st:0,c:0,done:0,bag:shuffle([0,1,2,3,4,0,1,2,3,4])};g.e=gE();$('gm').textContent='先数 S1，再看右图。';$('gn2').textContent='下一个事件';gshow()}
+$('gopts').onclick=e=>{const i=e.target.dataset.i;if(i==null||g.done)return;const ok=+i==g.e.k;g.done=1;setTimeout(()=>sfx(ok));if(ok){g.st++;g.c++;g.s+=100+20*(g.st-1)}else g.st=0;$('gm').textContent=(ok?'判对了。':`应该是「${GO[g.e.k]}」。`)+GX[g.e.k];
+ if(g.n==9){if(g.s>load('shift'))save('shift',g.s);$('gm').textContent+=` 值班结束，判对 ${g.c} / 10，得 ${g.s} 分。`;$('gn2').textContent='再值一班'}gshow();$('gn2').focus({preventScroll:true});$('gn2').scrollIntoView({block:'nearest'})};
+$('gn2').onclick=()=>{if(!g.done)return;if(g.n==9)return gnew();g.n++;g.done=0;g.e=gE();$('gm').textContent='';gshow();$('scr').scrollTop=0;$('gopts').firstChild.focus({preventScroll:true})};
+
+// ---- Bateman（隐式欧拉）
+const SC=[['注入 ²²²Rn，前 6 小时',['Rn222','Po218','Pb214','Bi214'],6*3600,3600,'小时',0,'²¹⁸Po 十几分钟就追上，²¹⁴Pb 和 ²¹⁴Bi 要三四个小时。²¹⁴Po 只活 164 微秒，活度始终等于 ²¹⁴Bi，所以没有单独画。'],['注入 ²²²Rn，20 天',['Rn222','Po218','Pb214','Bi214'],20*D,D,'天',0,'平衡之后，所有子核都跟着氡以 3.8 天的半衰期一起下降，四条线几乎重合。如果没有新的氡析出，等几周就够了；可惜材料里的 ²²⁶Ra 要 1600 年才减半。'],['停止注入 ²²⁰Rn',['Rn220','Pb212','Bi212'],72*3600,3600,'小时',1,'²²⁰Rn 几分钟内消失，之后由 10.6 小时的 ²¹²Pb 主导，²¹²Bi 比它略高并一起下降。三天后只剩约 1%，探测器可以马上回去取数据。']];
+let si=0,ser;$('scs').innerHTML=SC.map((s,i)=>`<button data-i="${i}">${s[0]}</button>`).join('');
+function solve([,L,Tm,,,eq]){const l=L.map(k=>Math.LN2/N[k][1]),A=l.map((x,i)=>eq||!i?1:0),n=l.map((x,i)=>A[i]/x),M=6000,dt=Tm/M,out=[A.slice()];for(let s=1;s<=M;s++){let f=0;for(let i=0;i<l.length;i++){n[i]=(n[i]+f*dt)/(1+l[i]*dt);f=n[i]*l[i]}if(s%20==0)out.push(n.map((v,i)=>v*l[i]))}return out}
+let bg;function bate(h){if(!$('bt').clientWidth)return;const s=$('bt'),S=SC[si],W=s.clientWidth,H=Math.max(280,Math.min(400,W*.42)),r=70,x=i=>44+i/300*(W-44-r),y=a=>16+(1.1-a)/1.1*(H-62);s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.style.height=H+'px';bg={x,W,r};let o='';
+ for(const a of[0,.5,1])o+=ln(44,y(a),W-r,y(a)).replace('--ink','--line').replace('2.5','1')+`<text x="38" y="${y(a)+5}" font-size="14" text-anchor="end">${a*100}%</text>`;
+ for(let i=0;i<=6;i++)if(W>500||i%2==0)o+=`<text x="${x(i*50)}" y="${H-26}" font-size="14" text-anchor="middle">${+(S[2]/S[3]*i/6).toFixed(1)}</text>`;o+=`<text x="${W-r}" y="${H-6}" font-size="14" text-anchor="end">${S[4]}</text>`;
+ S[1].forEach((k,j)=>{o+=`<path d="${ser.map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(v[j]).toFixed(1)).join('')}" fill="none" stroke="var(--s${j+1})" stroke-width="2.5"/>`;if(h!=null)o+=`<circle cx="${x(h)}" cy="${y(ser[h][j])}" r="5" fill="var(--s${j+1})" stroke="var(--bg)" stroke-width="2"/>`});
+ if(h!=null)o+=ln(x(h),16,x(h),y(0)).replace('2.5','1');S[1].forEach((k,j)=>o+=`<rect x="${W-r+10}" y="${20+j*26}" width="12" height="12" rx="2" fill="var(--s${j+1})"/><text x="${W-r+27}" y="${31+j*26}" font-size="16">${nm(k)}</text>`);
+ s.innerHTML=o;$('sct').textContent=S[6];[...$('scs').children].forEach((b,i)=>b.classList.toggle('on',i==si))}
+$('scs').onclick=e=>{if(e.target.dataset.i){si=+e.target.dataset.i;ser=solve(SC[si]);bate()}};
+$('bt').onpointermove=e=>{const r=$('bt').getBoundingClientRect(),i=Math.round((e.clientX-r.left-44)/(bg.W-44-bg.r)*300),S=SC[si];if(i<0||i>300){tip($('bt'));return bate()}bate(i);tip($('bt'),`${(S[2]/S[3]*i/300).toFixed(1)} ${S[4]}<br>`+S[1].map((k,j)=>`${nm(k)} ${(ser[i][j]*100).toFixed(1)}%`).join('<br>'),e.clientX-r.left,140)};$('bt').onpointerleave=()=>{tip($('bt'));bate()};
+
+// ---- β 谱与本底
+const Q=1018,me=511,beta=T=>{const E=T+me,p=Math.sqrt(T*T+2*T*me),e=2*Math.PI*83/137.036*E/p;return T<=0||T>=Q?0:p*E*(Q-T)**2*e/(1-Math.exp(-e))};
+const SP=[];for(let t=.5;t<Q;t++)SP.push(beta(t));const tot=SP.reduce((a,b)=>a+b),frac=SP.slice(1,140).reduce((a,b)=>a+b)/tot,mx=Math.max(...SP);window.__f=frac;
+function spec(){if(!$('bs').clientWidth)return;const s=$('bs'),W=s.clientWidth,H=Math.min(380,W*.72),x=t=>20+t/1040*(W-34),y=v=>H-44-v/mx*(H-90);s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.style.height=H+'px';let p='',f='';SP.forEach((v,i)=>{if(i%4)return;p+=(p?'L':'M')+x(i)+' '+y(v);if(i<=140)f+=`L${x(i)} ${y(v)}`});
+ s.innerHTML=`<path d="M${x(0)} ${y(0)}${f}L${x(140)} ${y(0)}z" fill="var(--hot)"/><path d="${p}" fill="none" stroke="var(--ink)" stroke-width="2.5"/>`+ln(20,y(0),W-10,y(0))+[0,200,400,600,800,1000].map(t=>`<text x="${x(t)}" y="${H-24}" font-size="14" text-anchor="middle">${t}</text>`).join('')+`<text x="${W-10}" y="${H-5}" font-size="14" text-anchor="end">电子能量（keV）</text><text x="20" y="18" font-size="17" font-weight="700">²¹⁴Pb → ²¹⁴Bi 基态的 β 能谱（计算）</text><text x="${x(560)}" y="${y(mx*.9)}" font-size="16">红色：1–140 keV</text>`;
+ $('bst').textContent=`这个简化谱里，红色部分占 ${(frac*100).toFixed(0)}%；由实验反推的比例是 15.8%，左边的计算用后者。`}
+$('bs').onpointermove=e=>{const r=$('bs').getBoundingClientRect(),t=Math.round((e.clientX-r.left-20)/(r.width-34)*1040);tip($('bs'),t>0&&t<Q?`电子 ${t} keV<br>中微子 ${Q-t} keV`:'',e.clientX-r.left,90)};$('bs').onpointerleave=()=>tip($('bs'));
+function calc(){const F=+$('fl2').value,a=3.62/(+$('gx').value?1.94:1)/(1+F*24/8520/.1813),p=a*.66,n=p*31557*$('br').value/100*.158;$('flV').textContent=F;$('cR').textContent=a.toFixed(2);$('cP').textContent=p.toFixed(2);$('cN').textContent=Math.round(n);
+ const rows=[['²¹⁴Pb',n,'hot'],['太阳中微子',300/1.16,'ink']],m=1300;$('cb').innerHTML=rows.map(([l,v,c])=>`<div class="bar"><span>${l}</span><i style="width:${Math.min(100,v/m*100)}%;background:var(--${c})"></i><b>${Math.round(v)}</b></div>`).join('')+`<p class="sm">${n<300/1.16*1.15?'²¹⁴Pb 已经和太阳中微子差不多。中微子无法屏蔽，再降氡，收益就越来越小。':`²¹⁴Pb 还是太阳中微子的 ${(n/300*1.16).toFixed(1)} 倍。`}</p>`}
+for(const i of['fl2','gx','br'])$(i).oninput=calc;
+
+// ---- 追踪游戏
+const RD=[['小圈',26],['中圈',40],['大圈',58]];let rd=1,k=null,tf=0;$('rads').innerHTML=RD.map((r,i)=>`<button data-i="${i}">${r[0]}</button>`).join('');
+let field={A:.06,B:.03,s:1},ve=[200,210];
+const vel=(x,y,f)=>{const P=Math.PI,{sin,cos}=Math;return[f.s*P*(f.A*sin(P*x)*cos(P*y)+f.B*sin(2*P*x)*cos(P*y)),-f.s*P*(f.A*cos(P*x)*sin(P*y)+2*f.B*cos(2*P*x)*sin(P*y))]};
+const px=(a,b)=>[20+a*360,20+b*380];
+function flow(){let o=`<rect x="20" y="20" width="360" height="380" fill="var(--b)" opacity=".3"/>`;for(let i=.07;i<1;i+=.108)for(let j=.07;j<1;j+=.108){const[u,v]=vel(i,j,field),[X,Yq]=px(i,j),m=Math.hypot(u,v),q=Math.min(26,m*110),a=Math.atan2(v*380,u*360);o+=`<path d="M${X-Math.cos(a)*q/2} ${Yq-Math.sin(a)*q/2}l${Math.cos(a)*q} ${Math.sin(a)*q}" stroke="var(--ink)" opacity=".5" stroke-width="1.6" marker-end="url(#ar)"/>`}
+ if(k&&k.t<.9&&!k.show)o+=`<circle cx="${px(...k.p0)[0]}" cy="${px(...k.p0)[1]}" r="${8+k.t*30}" fill="var(--bg)" stroke="var(--hot)" stroke-width="4" opacity="${1-k.t*.9}"/>`;
+ if(k&&k.show){o+=`<path d="${k.path.map((p,i)=>(i?'L':'M')+px(...p)).join('')}" fill="none" stroke="var(--hot)" stroke-width="3"/><circle cx="${px(...k.p0)[0]}" cy="${px(...k.p0)[1]}" r="5" fill="var(--bg)" stroke="var(--hot)" stroke-width="3"/><circle cx="${px(...k.p)[0]}" cy="${px(...k.p)[1]}" r="8" fill="var(--hot)"/>`}
+ o+=`<circle cx="${ve[0]}" cy="${ve[1]}" r="${RD[rd][1]}" fill="var(--a)" fill-opacity=".45" stroke="var(--ink)" stroke-width="3"/>`;
+ if(k&&!k.show)o+=`<rect x="20" y="406" width="${360*(1-k.t/k.T)}" height="8" fill="var(--hot)"/>`;$('fl').innerHTML=o;[...$('rads').children].forEach((b,i)=>b.classList.toggle('on',i==rd))}
+let G={r:0,h:0,l:0};
+function round(){G.r++;const A=.045+.011*G.r;field={A,B:(R()-.5)*.1,s:R()<.5?-1:1};const p0=[.2+R()*.6,.2+R()*.6];k={p0,p:p0.slice(),path:[p0],t:0,T:5,show:0,f:{...field,A:field.A*(.92+R()*.16)}};$('tm').textContent=`第 ${G.r} / 6 轮。²¹⁸Po 刚刚衰变，²¹⁴Pb 出发了。`;$('tgo').disabled=true;let last=performance.now();
+ const f=t=>{const d=Math.max(0,Math.min(.05,(t-last)/1000));last=t;k.t+=d;const[u,v]=vel(...k.p,k.f),c=z=>Math.max(.01,Math.min(.99,z));k.p=[c(k.p[0]+u*d+(R()-.5)*.003),c(k.p[1]+v*d+(R()-.5)*.003)];k.path.push(k.p.slice());if(k.t<k.T){flow();tf=requestAnimationFrame(f)}else fin()};tf=requestAnimationFrame(f)}
+function fin(){k.show=1;const[a,b]=px(...k.p),r=RD[rd][1],d=Math.hypot(a-ve[0],b-ve[1]),ok=d<=r;G.h+=ok;setTimeout(()=>sfx(ok));G.l+=Math.PI*r*r/(360*380);flow();$('tH').textContent=`${G.h}/${G.r}`;$('tL').textContent=(G.l/G.r*100).toFixed(1)+'%';$('tgo').disabled=false;let m=ok?'抓到了，这个 β 被打上标签剔除。':'漏掉了，它混进了低能数据。红线是它真实走过的路。';
+ if(G.r==6){if(G.h>load('track'))save('track',G.h);m+=` 六轮标记率 ${(G.h/6*100).toFixed(0)}%。真实情况难得多：XENON1T 只降低了约 6% 的 ²¹⁴Pb 本底，代价是 1.8% 的曝光量。对流越慢越容易追，XENONnT 若降到 0.1 cm/s，预计可降低 75%。`;$('tgo').textContent='再来 6 轮'}else $('tgo').textContent='下一轮';$('tm').textContent=m}
+$('tgo').onclick=()=>{if(k&&!k.show)return;if(!G.r||G.r==6){G={r:0,h:0,l:0};$('tH').textContent='0/0';$('tL').textContent='0%'}round()};
+$('rads').onclick=e=>{if(e.target.dataset.i&&!(k&&k.show&&G.r==6&&0)){rd=+e.target.dataset.i;if(!k||!k.show)flow();else{k=G.r==6?null:k;[...$('rads').children].forEach((b,i)=>b.classList.toggle('on',i==rd))}}};
+const mv=(x,y)=>{if(k&&k.show)return;ve=[Math.max(20,Math.min(380,x)),Math.max(20,Math.min(400,y))];flow()};
+$('fl').onpointerdown=e=>{const r=$('fl').getBoundingClientRect();mv((e.clientX-r.left)/r.width*400,(e.clientY-r.top)/r.height*420)};
+$('fl').onkeydown=e=>{const d={ArrowLeft:[-14,0],ArrowRight:[14,0],ArrowUp:[0,-14],ArrowDown:[0,14]}[e.key];if(d){e.preventDefault();mv(ve[0]+d[0],ve[1]+d[1])}};
+
+// ---- 本底条与表
+const BU=[['¹³⁶Xe',1550,'b','氙自带的同位素，2νββ 连续谱。'],['²¹⁴Pb',960,'a','²²²Rn 的子核，低能区最主要的来源。这个数按当时采用的基态分支比 12.7% 得出；2026 年用新的能谱模型重新分析同一次运行，得到 740 ± 30。'],['太阳中微子',300,'st','主要是 pp 中微子撞电子。无法屏蔽，本身也是信号。'],['探测器材料',270,'st','材料中铀、钍、⁴⁰K、⁶⁰Co 的 γ 做一次小角度康普顿散射。'],['¹²⁴Xe',250,'b','双电子俘获，集中在 64.3、约 37 和约 10 keV。'],['¹³³Xe',150,'st','中子活化产物，半衰期 5.2 天。β 之后总跟着 81 keV 的退激，所以只出现在 81 keV 以上。'],['⁸⁵Kr',90,'st','核燃料后处理释放到大气中的裂变产物，β 能量上限 687 keV。同样用低温精馏去除。'],['⁸³ᵐKr',80,'st','刻度源的微量残留，41.5 keV。']];
+$('bud').innerHTML=BU.map(([a,v,c,t])=>`<div class="bar"><span>${a}</span><i style="width:${v/1550*100}%;background:var(--${c})"></i><b>${v}</b><p>${t}</p></div>`).join('');
+const IC={U238:4.468e9*Y,Th234:24.10*D,Pa234:70.2,U234:2.455e5*Y,Th230:7.538e4*Y,Ra226:1600*Y,Rn222:3.8235*D,Po218:186,Pb214:1608,Bi214:1194,Po214:164.3e-6,Pb210:22.2*Y,Bi210:5.013*D,Po210:138.376*D,Th232:1.405e10*Y,Ra228:5.75*Y,Ac228:22140,Th228:1.9116*Y,Ra224:3.66*D,Rn220:55.6,Po216:.145,Pb212:38304,Bi212:3633,Po212:.299e-6,Tl208:183.18};
+$('tab').innerHTML='<tr><th>核素</th><th>方式</th><th>半衰期 ENSDF（本页采用）</th><th>半衰期 ICRP-107</th><th>Q（MeV）</th></tr>'+Object.keys(N).map(i=>`<tr><td>${nm(i)}</td><td>${mode[N[i][2]]}</td><td>${N[i][1]?fmtT(N[i][1]):'稳定'}</td><td>${IC[i]?fmtT(IC[i]):''}</td><td>${N[i][3]||''}</td></tr>`).join('');
+
+
+// ==== 阻止本领（NIST ASTAR / ESTAR / XCOM，液氙 2.86 g/cm³）
+const EG=[.01,.015,.02,.03,.05,.07,.1,.15,.2,.3,.5,.7,1,1.5,2,3,5,7,10],RH=2.86,
+eS=[10.55,8.041,6.604,4.997,3.539,2.849,2.298,1.848,1.619,1.396,1.242,1.201,1.199,1.242,1.3,1.422,1.658,1.885,2.219],eR=[.0005409,.001038,.001663,.00326,.007647,.01339,.02408,.0463,.07255,.1332,.2718,.4198,.6455,1.015,1.368,2.029,3.197,4.212,5.527],
+aS=[86.64,107.4,125.7,157.7,211.6,257.5,317.2,400.2,468.3,570.3,671,683.8,636.6,539.4,469.4,405.7,327,269.7,216.4],aR=[.0002138,.0002654,.0003083,.000379,.0004875,.0005729,.0006774,.0008168,.0009319,.001124,.001442,.001735,.002187,.003042,.00404,.006353,.01185,.01863,.03114],
+GE=[.01,.015,.02,.03,.03456,.034562,.04,.05,.06,.08,.1,.15,.2,.3,.4,.5,.6,.8,1,1.5,2,3,5,7,10],GM=[169.1,57.43,26.52,8.93,6.129,33.16,22.7,12.72,7.825,3.633,2.011,.7202,.376,.1797,.1223,.09699,.08281,.06696,.05785,.04594,.04078,.03681,.03583,.03709,.03987];
+const itp=(x,X,V)=>{let i=1;while(i<X.length-1&&X[i]<x)i++;const f=Math.log(x/X[i-1])/Math.log(X[i]/X[i-1]);return V[i-1]*(V[i]/V[i-1])**f};
+const fL=c=>c<.1?(c*1e4<10?(c*1e4).toPrecision(2):Math.round(c*1e4))+' μm':c<1?(c*10).toPrecision(2)+' mm':c<100?+c.toPrecision(2)+' cm':(c/100).toPrecision(2)+' m',fE=e=>e<1?(e*1000).toPrecision(3)+' keV':e.toFixed(2)+' MeV';
+const lenOf=(k,e)=>k==0?itp(e,EG,aR)/RH:k==1?itp(e,EG,eR)/RH:1/itp(e,GE,GM)/RH;
+const SPN=['α 粒子','电子','γ 光子'],SC2=['s2','s1','s3'];let sp=0;
+function rgd(){if(!$('rg').clientWidth)return;const s=$('rg'),W=s.clientWidth,H=Math.min(400,W*.78),e=10**$('se').value,x=E=>52+(Math.log10(E)+2)/3*(W-66),y=c=>H-42-(Math.log10(c)+5)/6.6*(H-60);s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.style.height=H+'px';let o='';
+ for(const[c,l]of[[1e-4,'1 μm'],[1e-2,'0.1 mm'],[1,'1 cm']])o+=ln(52,y(c),W-10,y(c)).replace('--ink','--line').replace('2.5','1')+`<text x="46" y="${y(c)+5}" font-size="14" text-anchor="end">${l}</text>`;
+ for(const[v,l]of[[.01,'10 keV'],[.1,'100 keV'],[1,'1 MeV'],[10,'10']])o+=`<text x="${x(v)}" y="${H-22}" font-size="14" text-anchor="${v==10?'end':'middle'}">${l}</text>`;o+=`<text x="${W-10}" y="${H-4}" font-size="14" text-anchor="end">能量</text>`;
+ for(let k=0;k<3;k++){let p='';const P=k==2?GE:EG;for(const E of P)p+=(p?'L':'M')+x(E)+' '+y(lenOf(k,E));o+=`<path d="${p}" fill="none" stroke="var(--${SC2[k]})" stroke-width="${k==sp?4:2}"/>`;const le=k==2?.3:k==1?.28:.28;o+=`<text x="${x(le)}" y="${y(lenOf(k,le))+(k==1?26:-12)}" font-size="16" font-weight="700" text-anchor="${k==1?'start':k==2?'end':'middle'}">${['α 射程','电子射程','γ 平均自由程'][k]}</text>`}
+ const L=lenOf(sp,e);o+=`<circle cx="${x(e)}" cy="${y(L)}" r="8" fill="var(--hot)" stroke="var(--bg)" stroke-width="2"/>`;s.innerHTML=o;
+ $('sps').innerHTML=SPN.map((n,i)=>`<button data-i="${i}" class="${i==sp?'on':''}">${n}</button>`).join('');$('seV').textContent=fE(e);$('srL').textContent='液氙中的'+(sp==2?'平均自由程':'射程');$('srV').textContent=fL(L);
+ const S=sp==2?0:itp(e,EG,sp?eS:aS)*RH;$('srT').textContent=sp==0?`入射时每微米损失约 ${(S/10).toFixed(0)} keV。电离挤在一起，电子很快被离子重新抓住，变成更多的光。`:sp==1?`入射时每微米损失约 ${S/10<1?(S/10).toFixed(2):(S/10).toFixed(1)} keV。这是沿弯曲路径的总长，电子不断被散射，直线穿透深度更短。`:e<.0346?'低于氙的 K 吸收边 34.6 keV，以 L 壳层光电吸收为主。':e<.3?'光电吸收为主，能量通常一次交清。':e>4?'康普顿散射与电子对产生都很重要，能量常分散到多处。':'康普顿散射为主，常常只留下一部分能量再继续走，因此会形成多次散射。';
+ const b=$('bragg'),w=b.clientWidth,h=190;b.setAttribute('viewBox',`0 0 ${w} ${h}`);b.style.height=h+'px';const V=[],M=120;for(let i=0;i<=M;i++){if(sp==2){V.push(Math.exp(-i/M*4));continue}const rr=L*(1-i/M)*RH,T=sp?eR:aR,Z=sp?eS:aS;if(rr<T[0]){V.push(i==M?0:Z[0]*RH*Math.min(1,Math.sqrt(rr/T[0])));continue}V.push(itp(rr,T,Z)*RH)}
+ const m=Math.max(...V),bx2=i=>14+i/M*(w-28),by=v=>h-46-v/m*(h-84);b.innerHTML=`<path d="M${bx2(0)} ${by(0)}${V.map((v,i)=>`L${bx2(i)} ${by(v)}`).join('')}L${bx2(M)} ${by(0)}z" fill="var(--${SC2[sp]})" opacity=".75"/>`+ln(14,by(0),w-14,by(0))+`<text x="14" y="18" font-size="16" font-weight="700">${sp==2?'还没相互作用的光子比例，随深度指数下降':'dE/dx 随深度的变化（连续慢化近似）'}</text><text x="14" y="${h-26}" font-size="14">0</text><text x="${w-14}" y="${h-26}" font-size="14" text-anchor="end">${fL(sp==2?4*L:L)}</text><text x="${w-14}" y="${h-6}" font-size="14" text-anchor="end">${sp==2?'四个平均自由程':sp?'电子快停下时损失才急剧上升':L>.0012?'临近终点的峰就是布拉格峰':'能量较低，已在布拉格峰之后'}</text>`}
+$('sps').onclick=e=>{if(e.target.dataset.i){sp=+e.target.dataset.i;rgd();$('sps').children[sp].focus()}};$('se').oninput=rgd;
+
+const RP=[['a','²²²Rn 的 α，5.49 MeV','液氙',.004683,'比一根头发还细。所以 α 的能量全部留在原地，表面上的 α 也只能污染贴壁的薄层。'],['a','²¹⁰Po 的 α，5.30 MeV','特氟龙',.002493,'埋在特氟龙深处的 α 根本出不来，只有表层二十几微米内的才会进入氙。'],['a','²²²Rn 的 α，5.49 MeV','空气',4.177,'空气比液氙稀薄两千多倍，α 能走几厘米，但一张纸就能挡住。'],['a','²¹⁴Po 的 α，7.69 MeV','铜',.001841,'链上能量很高的 α，也只能钻进铜里不到二十微米。'],['a','²¹⁴Po 的 α，7.69 MeV','水',.007353,'液氙密度是水的近三倍，这个 α 在两者里的射程却几乎一样，因为重元素每克的阻止能力更弱。'],['b','氚的最大 β，18.6 keV','液氙',.000516,'只有几微米。注入氚化甲烷后，每个衰变都是标准的点状低能事件。'],['b','¹⁴C 的最大 β，156 keV','水',.02716,'零点几毫米，勉强穿过皮肤的死皮层。'],['b','⁸⁵Kr 的最大 β，687 keV','液氙',.1433,'一两毫米，小于探测器能分辨的距离，所以仍是单次散射。'],['b','²¹⁴Pb 的最大 β，1.02 MeV','液氙',.2304,'即使中微子一点能量都没拿走，电子也只走两毫米。'],['b','²¹⁴Bi 的最大 β，3.27 MeV','铅',.2035,'两毫米铅能挡住电子，但会产生轫致辐射光子。'],['g','¹³¹ᵐXe 的 γ，164 keV','液氙',.593,'不到一厘米就被吸收，活化氙的谱线因此是干净的单能峰。'],['g','²¹⁴Bi 激发态的 γ，352 keV','液氙',2.41,'两三厘米。²¹⁴Pb 衰变时放出的这个 γ 几乎逃不出探测器，会把事件抬离低能区。'],['g','¹³⁷Cs 的 γ，662 keV','铅',.793,'铅的高原子序数让光电吸收很强，屏蔽常用它。'],['g','²⁰⁸Tl 的 γ，2615 keV','液氙',9.18,'约九厘米。探测器半径 66 厘米，外部 γ 不散射就走到中心的机会不到千分之一，这就是自屏蔽。'],['g','²⁰⁸Tl 的 γ，2615 keV','水',23.4,'需要好几米水才能压到可忽略，XENONnT 就泡在 700 吨的水箱里。'],['g','⁶⁰Co 的 γ，1332 keV','铜',2.19,'两厘米铜只能挡住一半多一点。']];
+let rgm,rfa=0;const RX=()=>10**$('rx').value;
+function rnew(){rgm={q:shuffle(RP.slice()).slice(0,8),n:0,s:0,d:0};$('rm').textContent='先想想它带不带电、有多重。';rdraw(0)}
+function rdraw(pr){if(!$('rgame').clientWidth)return;const s=$('rgame'),W=s.clientWidth,H=250,q=rgm.q[rgm.n],x=c=>16+(Math.log10(c)+4)/6.5*(W-32),L=q[3],g0=RX();s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.style.height=H+'px';let o=`<rect x="16" y="50" width="${W-32}" height="110" fill="var(--${q[2]=='空气'?'line':q[2]=='铅'||q[2]=='铜'?'dim':'b'})" opacity=".35"/>`;
+ for(const[c,l]of W>520?[[1e-4,'1 μm'],[7e-3,'头发 70 μm'],[.2,'硬币 2 mm'],[2.4,'2.4 cm'],[24,'篮球 24 cm'],[200,'2 m']]:[[1e-4,'1 μm'],[7e-3,'头发'],[.2,'硬币'],[24,'篮球']])o+=ln(x(c),160,x(c),168)+`<text x="${x(c)}" y="186" font-size="14" text-anchor="${c<2e-4?'start':c>100?'end':'middle'}">${l}</text>`;
+ o+=`<text x="16" y="212" font-size="14">对数刻度</text><text x="22" y="72" font-size="16" font-weight="700">${q[2]}</text>`+ln(x(g0),42,x(g0),160,'','hot').replace('2.5','5')+`<text x="${Math.max(60,Math.min(W-60,x(g0)))}" y="34" font-size="15" font-weight="700" text-anchor="middle">你的挡板</text>`;
+ if(pr>0){if(q[0]=='g'){for(let i=0;i<rgm.ph.length;i++){const X=x(Math.max(1e-4,rgm.ph[i]*L)),e=16+(X-16)*Math.min(1,pr*1.2),yy=82+i*4;o+=`<path d="M16 ${yy}H${e}" stroke="var(--ink)" stroke-dasharray="3 3" opacity=".5"/>`+(pr*1.2>=1?`<circle cx="${X}" cy="${yy}" r="3.5" fill="var(--hot)"/>`:'')}}
+  else{let p='M16 112';const e=16+(x(L)-16)*pr;for(let X=16;X<e;X+=4)p+=`L${X} ${112+(q[0]=='b'?Math.sin(X*.21)*9+Math.sin(X*.09)*9:0)}`;o+=`<path d="${p}" fill="none" stroke="var(--hot)" stroke-width="${q[0]=='a'?9:3}"/>`}
+  if(pr>=1)o+=ln(x(L),50,x(L),232,'stroke-dasharray="5 4"')+`<text x="${Math.max(70,Math.min(W-90,x(L)))}" y="246" font-size="16" font-weight="700" text-anchor="middle">实际 ${fL(L)}</text>`}
+ s.innerHTML=o;$('rxV').textContent=fL(g0);$('rq').textContent=`${q[1]}，打进${q[2]}`;$('ri').textContent=`第 ${rgm.n+1} / 8 轮，总分 ${rgm.s}，最高 ${load('range')}。${q[0]=='g'?'猜平均自由程。':'猜射程。'}`;$('rf').textContent=rgm.d?(rgm.n==7?'再玩一次':'下一轮'):'发射'}
+$('rx').oninput=()=>{if(!rgm.d)rdraw(0);else $('rxV').textContent=fL(RX())};
+const drag=e=>{if(rgm.d)return;const q=$('rgame').getBoundingClientRect();$('rx').value=(e.clientX-q.x-16)/(q.width-32)*6.5-4;rdraw(0)};$('rgame').onpointerdown=e=>{$('rgame').setPointerCapture(e.pointerId);drag(e)};$('rgame').onpointermove=e=>{if($('rgame').hasPointerCapture(e.pointerId))drag(e)};
+$('rf').onclick=()=>{if(rgm.d==2)return;if(rgm.d){if(rgm.n==7)return rnew();rgm.n++;rgm.d=0;$('rm').textContent='';return rdraw(0)}
+ const q=rgm.q[rgm.n],g0=RX(),df=Math.abs(Math.log10(g0/q[3])),pt=Math.round(100*Math.max(0,1-df));rgm.d=2;rgm.ph=Array.from({length:18},()=>-Math.log(1-R()));$('rx').disabled=true;
+ const end=()=>{rgm.d=1;rgm.s+=pt;setTimeout(()=>sfx(pt>=50));$('rx').disabled=false;let m=`${pt} 分，${df<.02?'几乎完全准确':`你猜的是实际的 ${(g0/q[3]).toPrecision(2)} 倍`}。${q[4]}`;if(rgm.n==7){if(rgm.s>load('range'))save('range',rgm.s);m+=` 八轮结束，共 ${rgm.s} / 800 分。`}$('rm').textContent=m;rdraw(1)};
+ if(still)return end();const t0=performance.now(),f=t=>{const p=Math.max(.01,Math.min(1,(t-t0)/900));if(p<1){rdraw(p);rfa=requestAnimationFrame(f)}else end()};rfa=requestAnimationFrame(f)};
+
+// ==== 通用选择题
+function quizz(P,pool,n,key,nx,dr,op=o=>o){let q,st;const ids=k=>$(P+k),go=()=>{st={n:0,s:0,d:0,q:shuffle(pool.slice()).slice(0,n)};ids('m').textContent='';show()},show=()=>{q=st.q[st.n];ids('q').textContent=q.q;dr&&dr(q);ids('i').textContent=`第 ${st.n+1} / ${n} 题，答对 ${st.s}，最高 ${load(key)}`;q.k=q.k||shuffle([q.a,...q.w]);ids('o').innerHTML=q.k.map((o,i)=>`<button data-i="${i}" ${st.d?'disabled':''}>${op(o,i)}</button>`).join('');ids('n').disabled=!st.d;ids('n').textContent=st.d&&st.n==n-1?'再来一轮':nx};
+ ids('o').onclick=e=>{const i=e.target.dataset.i;if(i==null||st.d)return;st.d=1;const ok=q.k[i]==q.a;st.s+=ok;setTimeout(()=>sfx(ok));ids('m').textContent=(ok?'对。':`应该是 ${q.a}。`)+q.x;if(st.n==n-1){if(st.s>load(key))save(key,st.s);ids('m').textContent+=` 这一轮答对 ${st.s} / ${n}。`}show();ids('n').focus({preventScroll:true});ids('n').scrollIntoView({block:'nearest'})};
+ ids('n').onclick=()=>{if(!st.d)return;if(st.n==n-1){pool.forEach(p=>p.k=0);return go()}st.n++;st.d=0;ids('m').textContent='';show();$('scr').scrollTop=0;$(P+'o').firstChild.focus({preventScroll:true})};go()}
+
+// ==== 长期平衡
+const UN=[['秒',1],['分钟',60],['小时',3600],['天',D],['年',Y]],EPR=[['Ra226','Rn222'],['Rn222','Po218'],['U238','U234'],['Pb210','Po210'],['Ra228','Th228'],['Pb212','Bi212'],['Rn222','Pb210'],['Pb214','Bi214'],['Po218','Pb214']],X5={Xe125:['¹²⁵Xe',16.9*3600],I125:['¹²⁵I',59.4*D]};
+$('ep').innerHTML=EPR.map((p,i)=>`<option value="${i}">${nm(p[0])} → ${nm(p[1])}${{'U238':'（中间核很短，可略）','Pb210':'（中间 ²¹⁰Bi 5 天，近似略去）','Ra228':'（中间 ²²⁸Ac 6 小时，略去）'}[p[0]]||(p[1]=='Pb210'?'（中间核很短，可略）':'')}</option>`).join('')+'<option value="x">¹²⁵Xe → ¹²⁵I</option><option value="c">自定义</option>';
+for(const i of['u1','u2'])$(i).innerHTML=UN.map((u,j)=>`<option value="${j}">${u[0]}</option>`).join('');
+const setT=(i,t)=>{let k=4;while(k&&t<UN[k][1])k--;$('u'+i).value=k;$('e'+i).value=+(t/UN[k][1]).toPrecision(5)};
+function setP(){const v=$('ep').value;if(v=='c')return;const p=v=='x'?[X5.Xe125[1],X5.I125[1]]:EPR[v].map(k=>N[k][1]);setT(1,p[0]);setT(2,p[1])}
+const A21=(l1,l2,t)=>{const d=(l2-l1)*t;return Math.abs(d)<1e-7?l2*t:l2/(l2-l1)*-Math.expm1(-d)};
+function eqd(){const T1=$('e1').value*UN[$('u1').value][1],T2=$('e2').value*UN[$('u2').value][1],s=$('eqc');if(!(T1>0&&T2>0)){$('eqt').textContent='请输入大于零的半衰期。';return}if(!s.clientWidth)return;
+ const l1=Math.LN2/T1,l2=Math.LN2/T2,rt=T1/T2,span=rt>=1?Math.min(8*T2,Math.max(8*T2,3*T1)):6*T1+2*T2>40*T1?40*T1:6*T1+2*T2,Sx=rt>=1&&rt<20?Math.max(8*T2,3*T1):span,t=$('et').value*Sx;
+ const W=s.clientWidth,H=Math.min(340,W*.7),x=u=>44+u/Sx*(W-58),y=a=>H-44-a/1.05*(H-70),A1=u=>Math.exp(-l1*u),A2=u=>A1(u)*A21(l1,l2,u);s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.style.height=H+'px';let o='';
+ for(const a of[0,.5,1])o+=ln(44,y(a),W-14,y(a)).replace('--ink','--line').replace('2.5','1')+`<text x="38" y="${y(a)+5}" font-size="14" text-anchor="end">${a*100}%</text>`;
+ [A1,A2].forEach((f,j)=>{let p='';for(let i=0;i<=200;i++)p+=(i?'L':'M')+x(Sx*i/200)+' '+y(f(Sx*i/200));o+=`<path d="${p}" fill="none" stroke="var(--s${j+1})" stroke-width="3"/><rect x="${54+j*96}" y="4" width="12" height="12" rx="2" fill="var(--s${j+1})"/><text x="${71+j*96}" y="15" font-size="15">${j?'子核活度':'母核活度'}</text>`});
+ o+=ln(x(t),24,x(t),y(0),'','hot').replace('2.5','2')+`<circle cx="${x(t)}" cy="${y(A2(t))}" r="6" fill="var(--s2)" stroke="var(--soft)" stroke-width="2"/><text x="44" y="${H-22}" font-size="14">0</text><text x="${W-14}" y="${H-22}" font-size="14" text-anchor="end">${fmtT(Sx)}</text>`;s.innerHTML=o;
+ const q=A21(l1,l2,t),nn=q*T2/T1,nf=v=>v==0?'0':v<1e-3||v>=1e5?v.toExponential(2).replace(/e\+?(-?)(\d+)/,(_,a,b)=>'×10'+(a?'⁻':'')+sup(b)):+v.toPrecision(3)+'';$('etV').textContent=fmtT(t||0);$('eA').textContent=nf(q);$('eN').textContent=nf(nn);
+ const lim=l2/(l2-l1),tm=Math.log(l2/l1)/(l2-l1),t99=Math.log(100)/(l2-l1);let h;
+ if(rt>=100)h=`<h3>长期平衡</h3><p>母核寿命是子核的 ${nf(rt)} 倍。活度比趋向 ${lim.toFixed(4)}，约 ${fmtT(t99)} 后达到极限值的 99%，大约是子核的 6.6 个半衰期。之后子核生多少就衰变多少，而原子数之比停在 T₂/T₁ = ${nf(1/rt)}。</p>`;
+ else if(rt>1.0001)h=`<h3>暂时平衡</h3><p>母核只比子核长寿 ${nf(rt)} 倍。子核活度在 ${fmtT(tm)} 时达到最大，此刻恰好等于母核；之后反超，活度比趋向 λ₂/(λ₂−λ₁) = ${nf(lim)}，两者一起按母核的半衰期下降。约 ${fmtT(t99)} 后达到极限值的 99%。</p>`;
+ else h=`<h3>不会平衡</h3><p>子核比母核长寿。母核先衰变光，子核积累到 ${fmtT(Math.abs(rt-1)<1e-3?T1/Math.LN2:tm)} 时活度最大，然后按自己的半衰期慢慢消失。活度比会一直增大，没有极限。</p>`;$('eqt').innerHTML=h}
+for(const i of['e1','e2','u1','u2'])$(i).addEventListener('input',()=>{$('ep').value='c';eqd()});$('ep').addEventListener('input',()=>{setP();eqd()});$('et').addEventListener('input',eqd);
+{const NA=6.02214e23,aRn=.9e-6*N.Rn222[1]/Math.LN2*1000,nRa=.0357*N.Ra226[1]/Math.LN2,mRa=nRa*226/NA*1e12;
+$('eqx').innerHTML=[['0.9 μBq/kg 是多少个氡原子？',`N = A·T½/ln2 = 0.9×10⁻⁶ × 3.302×10⁵ 秒 ÷ 0.693，乘以 1000 kg，得每吨 ${Math.round(aRn)} 个。论文给出的是约 430 个。`],['维持 35.7 mBq 的氡，需要多少镭？',`平衡时 A(²²⁶Ra) = A(²²²Rn)。假设产生的氡全部析出，需要 ${(nRa/1e9).toFixed(1)}×10⁹ 个 ²²⁶Ra，只有 ${mRa.toFixed(2)} 皮克。实际上多数氡困在材料内部，所以真实的镭更多。`],['为什么总也抽不干净？',`封住析出的氡，²²²Rn 每 3.8 天减半。但材料里的 ²²⁶Ra 1600 年才减半，供给在实验期间等于恒定。活度最终停在“供给率 ÷ 总质量”：35.7 mBq ÷ 8400 kg = ${(35.7/8.4).toFixed(2)} μBq/kg。`],['加上精馏之后呢？','多了一条移除途径 k，稳态变成 A = 供给率/M × λ/(λ+k)。当 k = λ 时减半。这是“本底计算器”卡带用的公式，也解释了离子贴壁为什么让 ²¹⁴Pb 只有 ²²²Rn 的约 0.66 倍。']].map(a=>`<div><h3>${a[0]}</h3><p>${a[1]}</p></div>`).join('');
+const cc=()=>{const U=$('cu').value=='U',v=+$('cp').value,a=Math.LN2/(U?N.U238[1]:N.Th232[1])*NA/(U?238.05079:232.03806)*1e3*1e-9*1e3;if(!(v>=0)){$('co').textContent='';$('ct').textContent='请输入数字。';return}$('co').textContent=+(a*v).toPrecision(3)+' mBq/kg';$('ct').textContent=`1 ppb ${U?'²³⁸U':'²³²Th'} 等于 ${a.toFixed(2)} mBq/kg。若整条链平衡，${U?'²²⁶Ra、²²²Rn、²¹⁴Pb':'²²⁸Ra、²²⁰Rn、²¹²Pb'} 也各是这个活度；全链${U?' 14 ':' 10 '}次衰变，总活度约 ${+(a*v*(U?14:10)).toPrecision(3)} mBq/kg。`};$('cu').addEventListener('input',cc);$('cp').addEventListener('input',cc);cc()}
+
+// ==== 氙的核素
+const XE=[[124,'','s','0.095%','双电子俘获，半衰期约 10²² 年，Q = 2857 keV。双 K 俘获峰在 64.3 keV。它抓中子的本领很强，会变成 ¹²⁵Xe，再变成 ¹²⁵I。'],[125,'','e','16.9 小时','电子俘获到 ¹²⁵I，主要 γ 为 188 和 243 keV。真正的麻烦是子核 ¹²⁵I：59.4 天半衰期，K 俘获加 35.5 keV 退激合成 67.3 keV 的峰，离 ¹²⁴Xe 的 64.3 keV 只差 3 keV。碘能被热吸气剂持续清除。'],[126,'','s','0.089%','理论上也能双电子俘获，Q = 918 keV，尚未观测到，实际视为稳定。'],[127,'','e','36.4 天','宇宙线活化产物。俘获后常伴随 203、172、375 keV 的 γ；若 γ 从边缘逃走，只留下碘的 K 壳层 33.2 keV 或 L 壳层约 5.2 keV，就会落进低能区。放在地下几个月即可消退。'],[128,'','s','1.91%','稳定。'],[129,'','s','26.4%','稳定，核自旋 1/2，用来寻找与自旋有关的暗物质。第一激发态 39.6 keV。'],[129,'m','i','8.88 天','中子非弹性散射或宇宙线产生，总共放出 236.1 keV。均匀混在液氙里，是很好的能量刻度点。'],[130,'','s','4.07%','稳定。'],[131,'','s','21.2%','稳定，核自旋 3/2。热中子吸收截面 85 靶恩，加上丰度高，天然氙吸收的热中子约四分之三归它，产物 ¹³²Xe 稳定无害。'],[131,'m','i','11.84 天','放出 163.9 keV。太阳中微子分析把能区上限定在 140 keV，正是为了避开它。也可由 ¹³¹I 源制备后注入。'],[132,'','s','26.9%','稳定，丰度最高的氙同位素。'],[133,'','b','5.25 天','由 ¹³²Xe 俘获中子产生。Q = 427 keV，β 后总伴随 81 keV 退激，谱从 81 keV 开始。AmBe 刻度后要等它衰减。'],[134,'','s','10.4%','能量上允许双β衰变，Q = 824 keV，尚未观测到。'],[135,'','b','9.14 小时','主要 γ 为 249.8 keV，Q = 1169 keV。它的热中子截面高达百万靶恩级，是反应堆里著名的“氙中毒”元凶。寿命短，在探测器里很快消失。'],[136,'','s','8.86%','2νββ 衰变，半衰期 2.17×10²¹ 年，Q = 2458 keV。XENONnT 在 1–140 keV 内事件最多的来源，也是寻找 0νββ 的靶核。'],[137,'','b','3.82 分钟','由 ¹³⁶Xe 俘获中子产生，Q = 4.16 MeV，β 谱跨过 2458 keV，是 0νββ 搜索的本底。XENONnT 预计每吨每年只产生 6 ± 5 个，约九成来自水箱外净化系统里的热中子。']];
+const XC={s:['var(--st)','var(--stt)'],e:['var(--hot)','light-dark(#fff,#12110c)'],b:['var(--b)','#12110c'],i:['var(--a)','#12110c']};let xi=0;
+const xe=()=>{$('xs').innerHTML=XE.map((x,i)=>`<button data-i="${i}" class="${i==xi?'on':''}" style="background:${XC[x[2]][0]};color:${XC[x[2]][1]}"><b>${sup(x[0])}${x[1]?'ᵐ':''}Xe</b><span>${x[3]}</span></button>`).join('');const x=XE[xi];$('xt').innerHTML=`<h3>${sup(x[0])}${x[1]?'ᵐ':''}Xe：${x[2]=='s'?'天然丰度 ':'半衰期 '}${x[3]}</h3><p style="max-width:60em">${x[4]}</p>`};
+$('xs').onclick=e=>{const b=e.target.closest('button');if(b){xi=+b.dataset.i;xe();$('xs').children[xi].focus()}};
+const NC=[[131,.21232*85,'¹³²Xe，稳定'],[129,.26401*21,'¹³⁰Xe，稳定'],[124,.00095*165,'¹²⁵Xe → ¹²⁵I'],[132,.26909*.45,'¹³³Xe'],[134,.10436*.265,'¹³⁵Xe'],[136,.08857*.26,'¹³⁷Xe'],[126,.00089*3.5,'¹²⁷Xe']],NS=NC.reduce((a,c)=>a+c[1],0);let nc=NC.map(()=>0);
+const nshow=()=>{const t=nc.reduce((a,b)=>a+b);$('nr').innerHTML=NC.map((c,i)=>`<div class="mini"><span>${sup(c[0])}Xe</span><div><i style="${nc[i]?'':'min-width:0;'}width:${t?nc[i]/t*100:0}%;background:var(--${i<2?'dim':'hot'})"></i><span class="sm">变成 ${c[2]}</span></div><b>${nc[i]}</b></div>`).join('')};
+for(const b of document.querySelectorAll('.nb'))b.onclick=()=>{const n=+b.dataset.n;let l;if(!n){nc=nc.map(()=>0);nshow();$('nm').textContent='';return}for(let i=0;i<n;i++){let u=R()*NS,k=0;while(k<6&&(u-=NC[k][1])>0)k++;nc[k]++;l=k}nshow();const t=nc.reduce((a,b)=>a+b),bad=t-nc[0]-nc[1];$('nm').textContent=n==1?`被 ${sup(NC[l][0])}Xe 抓住，变成 ${NC[l][2]}。${l<2?'没有留下放射性。':'这次活化了。'}`:`共 ${t} 次俘获，${bad} 次留下放射性产物，约 ${(bad/t*100).toFixed(1)}%。理论值约 1.4%，其中 ¹²⁴Xe 占近一半，尽管它的丰度不到千分之一。`};
+const CO=[['¹²⁷Xe',1530,36.4],['¹²⁹ᵐXe',1360,8.88],['¹³¹ᵐXe',1620,11.84],['¹³³Xe',1140,5.2475]];
+const cos=()=>{const a=+$('ca').value,d=+$('cd').value;$('caV').textContent=a;$('cdV').textContent=d;$('cr').innerHTML=CO.map(([n,s,T])=>{const l=Math.LN2/T,v=s*(1-Math.exp(-l*a))*Math.exp(-l*d);return`<div class="mini"><span>${n}</span><i style="width:${v/1620*100}%;background:var(--hot)"></i><b>${v>=100?Math.round(v):v>=.01?+v.toPrecision(2):v==0?0:'< 0.01'}</b></div>`}).join('')};$('ca').oninput=$('cd').oninput=cos;
+
+// ==== 材料
+const MA=[['不锈钢（低温容器）','mBq/kg',[13,.3,.6,.5,1.6,2.4,-.2],'²³⁸U 与 ²²⁶Ra 相差约四十倍，是平衡被打破的典型例子（²³⁸U 误差较大，13 ± 7；同一样品的质谱结果是 3.7 ± 0.6）。只看铀含量会严重高估氡。⁶⁰Co 来自冶炼时混入的钴源和宇宙线活化。'],['铜（场整形环）','mBq/kg',[-.33,-.18,-.22,.18,.45,.03,-.05],'电解精炼的无氧铜非常干净，多数核素只能给出上限；质谱更灵敏，测得 ²³⁸U 为 0.03 ± 0.01 mBq/kg。铜在地面会被宇宙线活化出 ⁶⁰Co，所以要尽早运到地下。'],['特氟龙（反射板）','mBq/kg',[-1,.15,-.1,-.08,.08,0,-.05],'放射性很低，对氙的 178 纳米紫外光反射率极高。缺点是含大量 ¹⁹F，表面的 ²¹⁰Po α 会通过 (α,n) 打出中子，并且容易吸附氡子体。'],['光电管 R11410','mBq/个',[9,.47,.47,.46,14.2,1.05,-.14],'单位是每个光电管，平均自 180 个样品。探测器里共有 494 个，且紧挨着液氙，是 γ 和中子本底的重要来源。陶瓷芯柱贡献了相当一部分 ²³⁸U。']],MI=['²³⁸U','²²⁶Ra','²²⁸Ra（²³²Th）','²²⁸Th','⁴⁰K','⁶⁰Co','¹³⁷Cs'];let mi=0;
+const mats=()=>{$('ms').innerHTML=MA.map((m,i)=>`<button data-i="${i}" class="${i==mi?'on':''}">${m[0]}</button>`).join('');const m=MA[mi],w=v=>Math.max(1,(Math.log10(v)+2)/3.4*100);$('mb').innerHTML=m[2].map((v,i)=>v?`<div class="mini"><span>${MI[i]}</span><i style="width:${w(Math.abs(v))}%;${v<0?'border:2px dashed var(--dim)':`background:var(--${i<2?'a':i<4?'b':'st'})`}"></i><b>${v<0?'< ':''}${Math.abs(v)}</b></div>`:`<div class="mini"><span>${MI[i]}</span><span class="sm dim">未报告</span><b></b></div>`).join('')+`<p class="sm" style="margin-top:10px">单位 ${m[1]}，条长为对数刻度。黄色铀系，蓝色钍系，虚线框为 95% 置信上限。</p>`;$('mt').innerHTML=`<h3>${m[0]}</h3><p>${m[3]}</p><h3>三个链外常客</h3><p>⁴⁰K：12.5 亿年，11% 的衰变放出 1461 keV γ。⁶⁰Co：5.27 年，同时放出 1173 和 1332 keV。¹³⁷Cs：30 年，662 keV，来自核试验与核事故沉降。</p>`};
+$('ms').onclick=e=>{if(e.target.dataset.i){mi=+e.target.dataset.i;mats();$('ms').children[mi].focus()}};
+$('em').innerHTML=[['低温管道',27],['时间投影室',26],['电缆管 1',13],['液氙净化',10],['低温容器',7],['电缆管 2',7],['气氙净化',5],['冷却塔',5]].map(([a,v])=>`<div class="mini"><span>${a}</span><i style="width:${v/27*100}%;background:var(--a)"></i><b>${v}%</b></div>`).join('');
+const HA=['²³⁸U（链的上段）','²²⁶Ra 段','²²⁸Ra 段（²³²Th）','²²⁸Th 段','⁴⁰K','⁶⁰Co','¹³⁷Cs','²³⁵U'],HP=[['1460.8',4,'钾的唯一一条强线，几乎每张本底谱上都有。'],['661.7',6,'人造裂变产物的标志。'],['1173.2',5,'与 1332.5 keV 总是成对出现。'],['1332.5',5,'锗探测器的能量分辨率通常就在这条线上标定。'],['351.9',1,'来自 ²¹⁴Pb。封样三周左右让 ²²²Rn 与 ²²⁶Ra 平衡，才能用它推算镭。'],['609.3',1,'来自 ²¹⁴Bi，发射概率约 45%，是 ²²⁶Ra 段最强的线。'],['1764.5',1,'来自 ²¹⁴Bi，能量高、穿透力强。'],['911.2',2,'来自 ²²⁸Ac，它与母核 ²²⁸Ra 很快平衡。'],['238.6',3,'来自 ²¹²Pb，发射概率约 44%。'],['2614.5',3,'来自 ²⁰⁸Tl，天然放射性里能量最高的强 γ 线。'],['583.2',3,'来自 ²⁰⁸Tl。只有 36% 的 ²¹²Bi 会走到它。'],['1001.0',0,'来自 ²³⁴ᵐPa，发射概率只有 0.84%，所以锗谱仪测 ²³⁸U 灵敏度差，常靠质谱补充。'],['185.7',7,'来自 ²³⁵U，但与 ²²⁶Ra 的 186.2 keV 几乎重叠，需要扣除。']];
+quizz('h',HP.map(([e,a,x])=>({q:e+' keV',a:HA[a],get w(){return shuffle(HA.filter((_,i)=>i!=a)).slice(0,3)},x})),8,'hpge','下一条',q=>{const E=parseFloat(q.q);let d='M0 230',z=7;for(let x=0;x<=800;x+=4){z=(z*137+53)%997;const e=x*3.5,b=95*Math.exp(-e/900)+12+z/997*9,pk=Math.max(0,1-Math.abs(x-E/3.5)/7);d+=`L${x} ${230-Math.max(b,b+pk*125*(pk>0))}`}$('hsp').innerHTML=`<path d="${d}L800 230z" fill="var(--a)"/>`});
+
+// ==== 刻度源
+const CS=[['³⁷Ar',0,.27,2.82,'内部注入','35.0 天','电子俘获，K 壳层 2.82 keV，L 壳层 0.27 keV。检验阈值附近的响应。35 天半衰期等不起，用完靠低温精馏移除。'],['⁸³ᵐKr',0,9.4,41.5,'内部注入','1.83 小时','由 ⁸³Rb（86.2 天）产生，先放 32.1 keV，经过半衰期约 154 纳秒的中间态再放 9.4 keV，合计 41.5 keV。XENONnT 约每两周注入一次，绘制光收集和电子寿命的位置图。'],['²²⁰Rn',0,1,569,'内部注入','55.6 秒','真正干活的是子核 ²¹²Pb（10.6 小时），其基态 β 在低能区近乎平坦，用来画电子反冲带。几天后就衰变干净。'],['²²²Rn',0,1,1018,'内部注入','3.82 天','专门研究本底本身：把 α 数和 ²¹⁴Pb 的 β 数直接联系起来，XENONnT 借此测得基态分支比 9.8%。'],['CH₃T',0,.5,18.6,'内部注入','12.3 年','氚化甲烷，β 上限 18.6 keV，几乎全在 WIMP 能区。LUX 率先使用。半衰期太长，必须确信净化系统能清除干净。'],['¹⁴C',0,1,156,'内部注入','5700 年','标记在甲烷上，β 上限 156 keV，把电子反冲响应延伸到更高能量。LUX 使用过。'],['¹³¹ᵐXe / ¹²⁹ᵐXe',0,163.9,236.1,'活化或注入','11.8 / 8.9 天','163.9 与 236.1 keV 两个单能点，中子刻度后自然出现，用于确定光与电子的增益 g1、g2。'],['外部 γ 源',0,662,2615,'放在容器外','数年到数十年','¹³⁷Cs、⁶⁰Co、²²⁸Th 等。早期的 XENON100 用 ⁶⁰Co 和 ²³²Th 源刻度电子反冲。探测器大了以后，自屏蔽让 γ 到不了中心，主要改用内部源。XENONnT 仍备有 ¹³⁷Cs 和 ²²⁸Th，可沿 U 形管送到容器旁。'],['²⁴¹AmBe',1,1,100,'放在容器外','433 年','²⁴¹Am 的 α 打在铍上放出中子，能量从零点几到约 11 MeV，常伴随 4.4 MeV γ，可用来标记中子。确定核反冲带和中子否决效率，副作用是活化氙。'],['⁸⁸YBe',1,.5,4.6,'放在容器外','107 天','⁸⁸Y 的 1.84 MeV γ 从铍里打出 152 keV 的准单能中子，核反冲最高约 4.6 keV，正好覆盖太阳 ⁸B 中微子信号。XENONnT 用它为 ⁸B 搜索刻度。'],['D–D 中子发生器',1,.7,74,'中子束','按需开关','氘氘聚变放出 2.45 MeV 中子，核反冲最高约 74 keV。方向和时间已知，LUX 和 LZ 用两次散射的角度直接算出反冲能量。']];let ci=1;
+const crul=()=>{if(!$('cl').parentNode.clientWidth)return;const s=$('cl'),W=Math.max(640,s.parentNode.clientWidth),x=v=>150+(Math.log10(v)+.7)/4.3*(W-170),H=CS.length*34+84;s.style.width=W+'px';s.setAttribute('viewBox',`0 0 ${W} ${H}`);let o='';for(const[v,l]of[[1,'1 keV'],[10,'10 keV'],[100,'100 keV'],[1000,'1 MeV']])o+=ln(x(v),22,x(v),H-30).replace('--ink','--line').replace('2.5','1')+`<text x="${x(v)}" y="${H-10}" font-size="14" text-anchor="middle">${l}</text>`;
+ o+=`<rect x="${x(1)}" y="22" width="${x(10)-x(1)}" height="${H-52}" fill="var(--a)" opacity=".18"/><text x="${(x(1)+x(10))/2}" y="15" font-size="14" text-anchor="middle">WIMP 搜索区（大致）</text>`;
+ CS.forEach((c,i)=>{const Yy=30+i*34+(c[1]?18:0),ls=[0,1,6].includes(i),cl=c[1]?'hot':'s1';o+=`<g class="nuc" data-i="${i}" tabindex="0" role="button" aria-label="${c[0]}"><rect x="2" y="${Yy}" width="${W-4}" height="32" fill="${i==ci?'var(--soft)':'transparent'}"/><text x="8" y="${Yy+21}" font-size="16" font-weight="${i==ci?700:500}">${c[0]}</text>`+(ls||i==7?[c[2],...(i==1?[32.1]:i==7?[1173,1332]:[]),c[3]].map(v=>`<circle cx="${x(v)}" cy="${Yy+16}" r="7" fill="var(--${cl})" stroke="var(--bg)" stroke-width="2"/>`).join(''):`<rect x="${x(c[2])}" y="${Yy+10}" width="${x(c[3])-x(c[2])}" height="12" rx="4" fill="var(--${cl})"/>`)+'</g>'});
+ o+=`<text x="${W-8}" y="42" font-size="14" text-anchor="end">蓝：电子反冲</text><text x="${W-8}" y="${30+8*34+36}" font-size="14" text-anchor="end">红：核反冲能量</text>`;s.innerHTML=o;const c=CS[ci];$('cx').innerHTML=`<h3>${c[0]}</h3><p style="max-width:60em">${c[4]}，半衰期 ${c[5]}。${c[6]}</p>`.replace('半衰期 按需','')};
+const cpk=e=>{const g=e.target.closest('.nuc');if(g){ci=+g.dataset.i;crul();return 1}};$('cl').onclick=cpk;$('cl').onkeydown=e=>{if((e.key=='Enter'||e.key==' ')&&(e.preventDefault(),cpk(e)))$('cl').querySelector(`[data-i="${ci}"]`).focus()};
+quizz('k',[['想每两周检查一次整个探测器的光收集均匀性，第二天就继续取数。','⁸³ᵐKr',['CH₃T','²⁴¹AmBe','³⁷Ar'],'它是惰性气体，能混匀整个体积，1.83 小时半衰期，一天后只剩万分之一左右。'],['要确认探测器对太阳 ⁸B 中微子产生的几 keV 核反冲有响应。','⁸⁸YBe',['²⁴¹AmBe','⁸³ᵐKr','²²⁰Rn'],'152 keV 中子最多给出约 4.6 keV 的核反冲，与 ⁸B 信号同一区间。'],['要画出 30 keV 以下、分布平坦的电子反冲带。','²²⁰Rn',['⁸³ᵐKr','²⁴¹AmBe','¹³⁷Cs'],'²¹²Pb 的 β 谱在低能处近乎平坦，而且几天后就消失。'],['想知道 2.8 keV 处的能量重建准不准。','³⁷Ar',['¹³¹ᵐXe','⁶⁰Co','²²²Rn'],'K 壳层俘获正好给出 2.82 keV 单能峰。'],['需要测出中子否决探测器抓到中子的效率。','²⁴¹AmBe',['⁸³ᵐKr','²²⁰Rn','³⁷Ar'],'4.4 MeV γ 与中子同时发出，可以用符合来标记中子。'],['要直接测量 ²¹⁴Pb 有多少概率衰变到基态。','²²²Rn',['²²⁰Rn','¹⁴C','⁸⁸YBe'],'²¹⁴Pb 是 ²²²Rn 的子核；²²⁰Rn 链里的是 ²¹²Pb。'],['中子刻度刚结束，想顺便用现成的谱线定出 g1、g2。','¹³¹ᵐXe / ¹²⁹ᵐXe',['CH₃T','¹⁴C','²²⁰Rn'],'中子已经把氙激发到这两个态，163.9 和 236.1 keV 线自然出现。'],['想用已知方向的中子，靠两次散射的角度直接算出反冲能量。','D–D 中子发生器',['²⁴¹AmBe','⁸⁸YBe','²²²Rn'],'准单能 2.45 MeV 中子加上准直束，运动学就能定出能量。']].map(([q,a,w,x])=>({q,a,w,x})),8,'calsrc','下一题',0,(o,i)=>`<svg viewBox="0 0 60 84" aria-hidden="true"><path d="M20 6h20v10H20z" fill="var(--ink)"/><path d="M23 16h14v16l12 38q0 9-8 9H19q-8 0-8-9l12-38z" fill="none" stroke="var(--ink)" stroke-width="3"/><path d="M18 52h24l6 18q0 7-7 7H19q-7 0-7-7z" fill="var(--${['hot','a','b','s3'][i]})"/></svg>${o}`);
+xe();nshow();cos();mats();setP();rnew();
+const extra=()=>{rgd();eqd();crul();if(rgm.d!=2)rdraw(rgm.d?1:0)};extra();
+
+ser=solve(SC[0]);draw();lens();gnew();calc();fire();flow();
+let lw=0;const all=()=>{chart();gn();bate();spec();extra()};
+// ==== 街机外壳
+const C2=(x,y,f)=>`<rect x="${x}" y="${y}" width="24" height="24" fill="${f}"/>`,Yl='#ffd61f',Bl='#58aee4',Rd='#ff7160',Wh='#f5f2e6';
+const GMS=[['relay','衰变接龙','α 还是 β？一路走到稳定的铅','chain',14,'步','chain',`<rect width="200" height="92" fill="#174a68"/>`+C2(150,6,Yl)+C2(124,32,Yl)+C2(98,58,Bl)+C2(72,32,Bl)+C2(46,6,Yl)+C2(20,32,Wh)+`<path d="M85 45h-0" stroke="${Wh}"/><circle cx="110" cy="70" r="6" fill="${Rd}"/>`],
+['range','射程竞猜','放好挡板，猜粒子停在哪里','range',800,'分','stop',`<rect width="200" height="92" fill="#6d1710"/><path d="M0 46H112" stroke="${Yl}" stroke-width="13"/><path d="M112 32l10 14-10 14z" fill="${Yl}"/><rect x="134" y="12" width="14" height="68" fill="${Wh}"/><path d="M0 74q12-14 24 0t24 0 24 0" stroke="${Bl}" stroke-width="4" fill="none"/>`],
+['shift','值班判图','看两次闪光，认出是谁来了','shift',1900,'分','tpc',`<rect width="200" height="92" fill="#23221b"/><path d="M10 76H190" stroke="${Wh}" stroke-width="3"/><path d="M30 76l5-38 5 38zM52 76l5-64 5 64z" fill="${Rd}"/><path d="M116 76q12 0 18-50 6 50 18 50z" fill="${Bl}"/>`],
+['track','追踪铅-214','它不发光，只能顺着水流猜','track',6,'个','time',`<rect width="200" height="92" fill="#1f6fa3"/><path d="M34 70C20 20 90 6 118 30s-8 48-34 32 6-34 20-24" stroke="${Wh}" stroke-width="4" fill="none" stroke-dasharray="9 7"/><circle cx="150" cy="48" r="26" fill="${Yl}" fill-opacity=".5" stroke="${Yl}" stroke-width="4"/><circle cx="154" cy="50" r="6" fill="${Rd}"/>`],
+['peak','锗谱认峰','一条 γ 峰，说出材料里有什么','hpge',8,'题','mat',`<rect width="200" height="92" fill="#4a3e00"/><path d="M0 40Q50 62 84 66L92 66 97 10 102 66 136 70 142 40 148 71 200 74V92H0z" fill="${Yl}"/>`],
+['pick','选刻度源','八个任务，每次只能拿一种源','calsrc',8,'题','cal',`<rect width="200" height="92" fill="#12384f"/>`+[[34,Rd],[84,Yl],[134,Bl]].map(([x,c])=>`<rect x="${x+7}" y="12" width="18" height="10" fill="${Wh}"/><path d="M${x+9} 22h14v14l9 38q0 6-6 6H${x+6}q-6 0-6-6l9-38z" fill="${Wh}" fill-opacity=".3" stroke="${Wh}" stroke-width="2"/><path d="M${x+5} 54h22l5 20q0 5-6 5H${x+6}q-6 0-6-5z" fill="${c}"/>`).join('')]];
+const LAB=[['chain','衰变链图鉴','逐个核素查看','²²²Rn',Yl,'relay'],['lens','相互作用','从夸克到隧穿','W⁻',Rd,0],['tpc','探测器信号','放一个事件看波形','S1',Bl,'shift'],['stop','阻止本领','射程与布拉格峰','dE',Yl,'range'],['time','活度与时间','子核怎样追上来','λN',Bl,'track'],['eq','长期平衡','计算器和算例','A=A',Yl,0],['calc','本底计算器','动手把氡压下去','μBq',Rd,0],['iso','氙与活化','射入中子试试','Xe',Bl,0],['mat','材料放射性','钢、铜、特氟龙','Cu',Yl,'peak'],['cal','刻度源','十一类常用源','Kr',Bl,'pick'],['budget','全部本底','谁贡献最多','ER',Rd,0],['src','数据来源','论文与核素表','i',Wh,0]];
+const star=g=>{const f=load(g[3])/g[4];return f>=.9?3:f>=.6?2:f>0?1:0},menu=()=>{$('gm1').innerHTML=GMS.map(g=>`<button class="cart" data-go="${g[0]}"><svg viewBox="0 0 200 92" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${g[7]}</svg><b>${g[1]}</b><span>${g[2]}</span><em aria-label="${star(g)} 颗星">${'★'.repeat(star(g))}${'☆'.repeat(3-star(g))}</em></button>`).join('');
+ $('gm2').innerHTML=LAB.map(l=>`<button class="disk" data-go="${l[0]}"><i style="background:${l[4]}">${l[3]}</i><div>${l[1]}<small>${l[2]}</small></div></button>`).join('')};
+const padOK=(()=>{try{return!!navigator.getGamepads()}catch{return false}})();let tilt=()=>{},pad=null,lt=0,snd=1,ac,view='',sel=null,box=null;try{snd=localStorage.getItem('xnt-mute')?0:1}catch{}
+function beep(f,d=.07,w=0){if(!snd)return;try{ac=ac||new AudioContext();const o=ac.createOscillator(),q=ac.createGain(),t=ac.currentTime+w;o.type='square';o.frequency.value=f;q.gain.setValueAtTime(.035,t);q.gain.exponentialRampToValueAtTime(.0005,t+d);o.connect(q).connect(ac.destination);o.start(t);o.stop(t+d)}catch{}}
+function sfx(ok){rumble(ok);if(ok){beep(660);beep(990,.12,.08)}else beep(150,.22);led();$('led').textContent=ok?'命中！':'再来！';clearTimeout(lt);lt=setTimeout(led,1400)}
+function led(){const g=GMS.find(x=>x[0]==view);$('led').textContent=g?`最高 ${load(g[3])} ${g[5]}`:`星星 ${GMS.reduce((a,x)=>a+star(x),0)} / 18`}
+const scr=$('scr'),mark=e=>{scr.querySelectorAll('.sel').forEach(x=>x.classList.remove('sel'));sel=e;if(e){box=e.getBoundingClientRect();e.classList.add('sel')}};
+function show(){let v=location.hash.slice(1);const g=GMS.find(x=>x[0]==v),l=LAB.find(x=>x[0]==v);if(!g&&!l)v='';const old=view;view=v;stop();
+ for(const e of scr.children)if(e.id!='bar'&&e.tagName!='svg')e.classList.remove('cur');$(v=='relay'?'chain':v||'menu').classList.add('cur');$('chain').classList.toggle('game',v=='relay');$('bar').hidden=!v;
+ const d0={range:'#rx',track:'#fl',relay:'#info button',shift:'#gopts button',peak:'#ho button',pick:'#ko button'}[v];if(v=='relay'){$('ch').textContent='衰变接龙';$('cp').textContent='每一步是 α 还是 β⁻？走对了，核素图上就亮一格。三次机会，走到稳定的铅。';$('mQuiz').click()}else if(v=='chain'){$('ch').textContent='一条衰变链，如何闯进暗物质探测器';$('cp').textContent='XENONnT 在意大利格兰萨索地下用液氙寻找暗物质。探测器材料里的微量铀、钍会不断放出氡，氡溶进氙里继续衰变。点核素看它的角色，或者亲手让它衰变。';$('mBrowse').click()}
+ const t=g?g[6]:l&&l[5];$('rel').hidden=!t;if(t){$('rel').textContent=g?'看原理：'+LAB.find(x=>x[0]==t)[1]:'去玩：'+GMS.find(x=>x[0]==t)[1];$('rel').dataset.go=t}
+ menu();led();scr.classList.remove('on');void scr.offsetWidth;scr.classList.add('on');scr.scrollTop=0;all();mark(null);box=null;if(d0)mark(scr.querySelector(d0));
+ hints();if(v)attStop();else if(!old&&!seen)attGo();else attIdle();
+ const f=!v&&old&&scr.querySelector(`#menu [data-go="${old}"]`);if(f){mark(f);f.focus({preventScroll:true});f.scrollIntoView({block:'nearest'})}else if(!v)mark($('gm1').firstChild)}
+const go=v=>{beep(v?520:300);if(location.hash.slice(1)==v)show();else location.hash=v;if(!v&&location.hash=='')show()};
+addEventListener('hashchange',show);scr.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
+$('back').onclick=$('kB').onclick=()=>{if(view)go('')};$('kC').onclick=()=>{const c=GMS.filter(x=>x[0]!=view);go(c[R()*c.length|0][0])};
+$('snd').onclick=()=>{snd=1-snd;try{snd?localStorage.removeItem('xnt-mute'):localStorage.setItem('xnt-mute','1')}catch{}snl();beep(700)};const snl=()=>{$('snd').textContent=snd?'音效开':'音效关';$('snd').setAttribute('aria-pressed',!!snd)};snl();
+const foc=()=>[...scr.querySelectorAll('button,input,select,summary,a[href],[tabindex="0"]')].filter(e=>!e.disabled&&e.getClientRects().length);
+function near(){if(sel&&sel.isConnected&&sel.getClientRects().length&&!sel.disabled)return sel;const g0=view=='relay'&&scr.querySelector('#info button');if(g0)return g0;const F=foc();if(!F.length)return null;if(!box)return F.find(e=>!e.closest('#bar'))||F[0];const cx=box.x+box.width/2,cy=box.y+box.height/2;return F.map(e=>{const b=e.getBoundingClientRect();return[Math.hypot(b.x+b.width/2-cx,b.y+b.height/2-cy),e]}).sort((a,b)=>a[0]-b[0])[0][1]}
+const DV={l:[-1,0],r:[1,0],u:[0,-1],d:[0,1]},KY={l:'ArrowLeft',r:'ArrowRight',u:'ArrowUp',d:'ArrowDown'};
+function push(d){const had=sel&&sel.isConnected,c=near(),[dx,dy]=DV[d];if(!c)return;if(!had)mark(c);
+ if(c.id=='fl'&&k&&!k.show)return c.dispatchEvent(new KeyboardEvent('keydown',{key:KY[d]}));
+ if(c.type=='range'&&dx){const a=+c.min,b=+c.max;c.value=+c.value+dx*(b-a)/40;c.dispatchEvent(new Event('input',{bubbles:true}));return}
+ const b=c.getBoundingClientRect(),S=scr.getBoundingClientRect();let best,bs=1e9;for(const e of foc()){if(e==c||(e.closest('#bar')&&!dy))continue;const q=e.getBoundingClientRect();const px=(q.x+q.width/2)-(b.x+b.width/2),py=(q.y+q.height/2)-(b.y+b.height/2),m=px*dx+py*dy,o=dx?Math.max(0,Math.abs(py)-Math.min(b.height,q.height)/2):Math.max(0,q.x-b.right,b.x-q.right)+Math.abs(px)*.2;if(m<6||(!view&&dx&&o>0))continue;const v=m+2.5*o;if(v<bs){bs=v;best=e}}
+ const far=best&&dy&&!best.closest('#bar')&&(dy>0?best.getBoundingClientRect().top>S.bottom+S.height*.35:best.getBoundingClientRect().bottom<S.top-S.height*.35);
+ if(best&&!far){mark(best);best.focus({preventScroll:true});best.scrollIntoView({block:'nearest',inline:'nearest'});box=best.getBoundingClientRect();if(best.closest('#menu .cart')&&best.parentNode.firstChild==best)scr.scrollTop=0;beep(400,.03)}else if(dy)scr.scrollBy({top:dy*160,behavior:still?'auto':'smooth'})}
+$('kA').onclick=()=>{const c=near();if(!c)return;mark(c);if(c.tagName=='SELECT'){c.selectedIndex=(c.selectedIndex+1)%c.length;c.dispatchEvent(new Event('input',{bubbles:true}));return beep(500)}if(c.id=='rx')return $('rf').click();if(c.id=='fl'){beep(520,.05);return $('tgo').click()}if(c.type=='range')return;beep(520,.05);c.dispatchEvent(new MouseEvent('click',{bubbles:true,cancelable:true}));if(!sel||!sel.isConnected||sel.disabled){sel=null;const n=near();if(n)mark(n)}};
+scr.addEventListener('focusin',e=>{if(e.target!=sel&&e.target!=scr)mark(e.target)});
+{const J=$('joy'),b=J.firstChild;let d=0,tm=0;tilt=(x,y)=>{b.style.transform=`translate(${x*17}px,${y*17}px)`};const rd=e=>{const q=J.getBoundingClientRect(),x=e.clientX-q.x-q.width/2,y=e.clientY-q.y-q.height/2;return Math.hypot(x,y)<9?0:Math.abs(x)>Math.abs(y)?(x<0?'l':'r'):(y<0?'u':'d')},set=n=>{if(n==d)return;clearInterval(tm);d=n;const v=n?DV[n]:[0,0];tilt(...v);if(n){push(n);let c=0;tm=setInterval(()=>{if(++c>2)push(n)},140)}},off=()=>set(0);
+J.onpointerdown=e=>{e.preventDefault();J.setPointerCapture(e.pointerId);set(rd(e))};J.onpointermove=e=>{if(J.hasPointerCapture(e.pointerId))set(rd(e))};J.onpointerup=J.onpointercancel=J.onlostpointercapture=off}
+for(const i of['kA','kB','kC'])$(i).onpointerdown=e=>e.preventDefault();
+addEventListener('keydown',e=>{if(e.key=='Escape'&&view)return go('');const d=Object.keys(KY).find(x=>KY[x]==e.key);if(!view&&d){e.preventDefault();push(d)}});
+// ---- 开场巡游
+let seen=0,atm=0,idl=0,ai=0;const attOn=()=>scr.classList.contains('att');
+const hints=()=>{$('hint').innerHTML=pad?(view?'手柄：摇杆或十字键选择，A 确定，B 返回<br>X 随机一盘，Y 看原理或去玩，右摇杆翻页':'手柄：摇杆挑一盘，A 开始，X 随机一盘<br>右摇杆翻页'):view?'摇杆选择，红键确定，蓝键回选单<br>也可以直接点屏幕':'推动摇杆挑一盘，按红键开始<br>'+(padOK?'也可以点屏幕、用方向键或接上手柄':'也可以点屏幕或用方向键（这里读不到手柄）')};
+function attGo(){if(view)return;clearTimeout(atm);clearTimeout(idl);scr.classList.add('att');let n=0;const T=[...$('gm1').children];const tick=()=>{const e=T[ai%6];mark(e);const q=e.getBoundingClientRect(),S=scr.getBoundingClientRect();if(q.bottom>S.bottom-70)scr.scrollTop+=q.bottom-S.bottom+80;else if(q.top<S.top+16)scr.scrollTop=Math.max(0,scr.scrollTop+q.top-S.top-70);if(still)return;ai++;atm=setTimeout(tick,n++<7?360:1100)};tick()}
+function attStop(){clearTimeout(atm);clearTimeout(idl);scr.classList.remove('att')}
+function attIdle(){attStop();if(!view)idl=setTimeout(attGo,20000)}
+const touch=()=>{seen=1;if(!view)attIdle()};
+for(const t of['pointerdown','wheel'])addEventListener(t,touch,{capture:true,passive:true});
+$('go1').onclick=()=>{if(sel)go(sel.dataset.go)};
+scr.addEventListener('pointerover',e=>{const c=e.target.closest('.cart');if(c&&e.pointerType=='mouse'&&attOn()&&seen){touch();mark(c)}});
+addEventListener('keydown',e=>{const a=attOn();touch();if(a&&(e.key=='Enter'||e.key==' ')&&sel){e.preventDefault();e.stopPropagation();go(sel.dataset.go)}},true);
+// ---- 实体手柄
+const read=()=>{try{return[...navigator.getGamepads()].filter(p=>p&&p.connected)}catch{return null}};
+const rumble=ok=>{try{pad&&pad.vibrationActuator&&pad.vibrationActuator.playEffect('dual-rumble',{duration:ok?90:240,strongMagnitude:ok?.25:.8,weakMagnitude:ok?.6:.3}).catch(()=>{})}catch{}};
+let pb=[],pd=0,pn=0,pt=0,praf=0;const BT={0:'kA',9:'kA',1:'kB',8:'kB',2:'kC'};
+function poll(t){praf=requestAnimationFrame(poll);const L=read();if(!L||!L.length){if(pad){pad=null;pb=[];pd=0;tilt(0,0);hints();$('led').textContent='手柄断开';clearTimeout(lt);lt=setTimeout(led,1600)}cancelAnimationFrame(praf);praf=0;return}
+ const act=p=>p.buttons.some(b=>b.pressed)||p.axes.slice(0,2).some(v=>Math.abs(v)>.5),q=L.find(act)||L.find(p=>pad&&p.index==pad.index)||L[0];
+ if(!pad||pad.index!=q.index){pb=[];pd=0;hintNew=1}pad=q;if(hintNew){hintNew=0;hints();$('led').textContent='手柄已连接';clearTimeout(lt);lt=setTimeout(led,1600)}
+ const dt=Math.min(.05,(t-pt)/1000||0);pt=t;const B=i=>!!(q.buttons[i]&&q.buttons[i].pressed),dz=v=>Math.abs(v||0)<.25?0:(v-Math.sign(v)*.25)/.75;
+ let x=dz(q.axes[0]),y=dz(q.axes[1]);if(q.mapping=='standard'){if(B(14))x=-1;if(B(15))x=1;if(B(12))y=-1;if(B(13))y=1}else{const h=q.axes[9];if(h!=null&&Math.abs(h)<=1.01){const k8=Math.round((h+1)*3.5);x=[0,1,1,1,0,-1,-1,-1][k8];y=[-1,-1,0,1,1,1,0,-1][k8]}}
+ const now=q.buttons.map(b=>b.pressed);if(x||y||now.some((v,i)=>v&&!pb[i])){const a=attOn();touch();if(a&&!view&&sel)mark(sel)}
+ if(!d0j)tilt(x,y);
+ const c=x||y?near():null;
+ if(c&&c.id=='fl'&&k&&!k.show){mv(ve[0]+x*dt*250,ve[1]+y*dt*250);pd=0}
+ else if(c&&c.type=='range'&&!c.disabled&&Math.abs(x)>=Math.abs(y)&&x){const a=+c.min,b=+c.max,st=+c.step||1;fr+=x*Math.abs(x)*dt*(b-a)*.55;const m=Math.trunc(fr/st);if(m){fr-=m*st;c.value=+c.value+m*st;c.dispatchEvent(new Event('input',{bubbles:true}))}pd=0}
+ else{const n=Math.max(Math.abs(x),Math.abs(y))<.35?0:Math.abs(x)>Math.abs(y)?(x<0?'l':'r'):(y<0?'u':'d');if(n!=pd){pd=n;pn=t+380;if(n)push(n)}else if(n&&t>pn){pn=t+130;push(n)}}
+ const rs=q.mapping=='standard'?dz(q.axes[3]):0;if(rs)scr.scrollTop+=rs*dt*1100;
+ now.forEach((v,i)=>{if(v&&!pb[i]){if(BT[i])$(BT[i]).click();else if(i==3&&!$('rel').hidden&&view)$('rel').click()}});pb=now}
+let hintNew=0,d0j=0,fr=0;const wake=()=>{if(!praf)praf=requestAnimationFrame(poll)};
+addEventListener('gamepadconnected',wake);setInterval(()=>{if(!praf&&!document.hidden){const L=read();if(L&&L.length)wake()}},700);
+if(!padOK)$('mq').title='这个浏览器或页面限制了手柄读取';
+$('joy').addEventListener('pointerdown',()=>d0j=1);for(const t of['pointerup','pointercancel'])$('joy').addEventListener(t,()=>d0j=0);
+const ro=new ResizeObserver(()=>{const w=scr.clientWidth;if(w!=lw){lw=w;all()}});ro.observe(scr);show();
+}
+</script>
+</body></html>
